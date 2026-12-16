@@ -1,0 +1,11 @@
+[
+    {
+        "run_id":"ac018fdd-aac6-40c4-a591-a79cd2be2d73",
+        "source_file":"Payments_Transaction_Monitoring.csv",
+        "start_time":"2026-12-15T13:20:24.463",
+        "end_time":null,
+        "status":"started",
+        "row_count":50000,
+        "column_count":14
+    }
+]
