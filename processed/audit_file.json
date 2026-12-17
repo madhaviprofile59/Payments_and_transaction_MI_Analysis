@@ -6,6 +6,11 @@
         "end_time":null,
         "status":"started",
         "row_count":50000,
-        "column_count":14
+        "column_count":14,
+        "profiling_status":"completed",
+        "missing_or_invalid_date_count":150,
+        "duplicate_transaction_id_extra_rows":80,
+        "missing_alert_flag_after_mapping":5,
+        "missing_confirmed_fraud_after_mapping":16
     }
 ]
