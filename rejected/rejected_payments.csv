@@ -1,0 +1,561 @@
+transaction_id,transaction_date,customer_id,payment_channel,merchant_category,transaction_amount_gbp,transaction_status,failure_reason,processing_time_ms,risk_score,alert_flag,confirmed_fraud,fee_gbp,customer_country,source_row,reason_code
+T00000265,N/A,C008399,Card Online,Fashion,62.54,Completed,,1030,32,0,0,0.23,UK,266,invalid_date
+T00000353,bad-date,C007465,Mobile Wallet,Fashion,113.32,Completed,,1086,19,0,0,0.39,UK,354,invalid_date
+T00000684,bad-date,C002388,Bank Transfer,Dining,38.08,Completed,,1921,19,0,0,0.2,UK,685,invalid_date
+T00000773,2026-01-02,C011421,Direct Debit,Utilities,136.07,Unknown,,5856,35,0,0,0.15,Germany,774,invalid_status
+T00001039,bad-date,C004895,Card Online,Fashion,39.7,Completed,,1059,34,0,0,0.18,France,1040,invalid_date
+T00001705,2026-13-05,C008462,Card Online,Crypto Exchange,72.95,Completed,,1028,46,0,0,0.25,France,1706,invalid_date
+T00001792,2026-01-04,C013414,Bank Transfer,Crypto Exchange,55.87,Completed,,-1,36,0,0,0.2,Germany,1793,negative_time
+T00001794,bad-date,C005701,Card Present,Travel,317.26,Declined,Issuer Decline,445,20,0,0,0.0,UK,1795,invalid_date
+T00001829,2026-01-04,C000931,Card Online,Entertainment,73.68,Completed,,-1,11,0,0,0.25,Ireland,1830,negative_time
+T00002050,2026-01-05,C001636,Card Online,Entertainment,37.77,Completed,,1060,150,0,0,0.18,UK,2051,risk_out_of_range
+T00002027,2026-01-05,C003937,Card Present,Healthcare,63.63,Completed,,873,24,0,0,0.23,Ireland,2063,duplicate_conflicting
+T00002137,2026-01-05,C001954,Card Online,Fashion,27.75,Unknown,,494,30,0,0,0.16,UK,2138,invalid_status
+T00002216,bad-date,C011612,Mobile Wallet,Groceries,13.81,Completed,,1564,32,0,0,0.09,UK,2217,invalid_date
+T00002273,2026-01-05,C003752,Direct Debit,Entertainment,13.33,Completed,,3952,999,0,0,0.15,Germany,2274,risk_out_of_range
+T00002308,2026-01-05,C000667,Card Online,Fashion,107.99,Completed,,-1,29,0,0,0.32,Germany,2309,negative_time
+T00002331,2026-01-06,C010642,Card Online,Electronics,120.47,Completed,,734,16,0,0,0.34,UK,2582,duplicate_conflicting
+T00002636,2026-01-06,C007028,Bank Transfer,Healthcare,218.19,Completed,,-1,15,0,0,0.2,UK,2637,negative_time
+T00002659,2026-01-06,C002179,Card Present,Fashion,58.46,Completed,,-1,32,0,0,0.22,UK,2660,negative_time
+T00002680,2026-01-06,C012973,Card Online,Travel,90.01,Completed,,603,-5,0,0,0.28,Ireland,2681,risk_out_of_range
+T00002776,2026-01-06,C003821,Card Online,Electronics,341.37,Unknown,,708,39,0,0,0.78,Germany,2777,invalid_status
+T00002849,N/A,C010138,Bank Transfer,Groceries,191.16,Completed,,880,28,0,0,0.2,France,2850,invalid_date
+T00002894,2026-01-06,C010493,Card Present,Fashion,76.05,Completed,,645,31,0,2,0.25,UK,2895,invalid_fraud_flag
+T00002842,2026-01-06,C007602,Card Present,Groceries,57.99,Completed,,515,30,0,0,0.22,UK,2907,duplicate_conflicting
+T00002968,bad-date,C003284,Bank Transfer,Utilities,87.51,Completed,,1702,21,0,0,0.2,France,2969,invalid_date
+T00001953,2026-01-06,C005007,Card Present,Dining,7.97,Completed,,398,29,0,0,0.12,France,3064,duplicate_conflicting
+T00003153,2026-02-30,C006637,Card Online,Gambling,78.85,Completed,,1263,17,0,0,0.26,UK,3154,invalid_date
+T00003188,2026-01-07,C012096,Card Present,Entertainment,21.57,Completed,,-1,5,0,0,0.14,UK,3189,negative_time
+T00001874,2026-01-07,C012549,Card Present,Entertainment,17.19,Completed,,541,11,0,0,0.13,UK,3248,duplicate_conflicting
+T00003310,2026-01-07,C005588,Card Online,Travel,522.65,Unknown,,584,35,0,0,1.15,France,3311,invalid_status
+T00003031,2026-01-07,C009485,Mobile Wallet,Dining,17.3,Declined,Limit Exceeded,932,28,0,0,0.0,Germany,3327,duplicate_conflicting
+T00000939,2026-01-07,C001452,Card Online,Electronics,1331.79,Completed,,487,6,0,0,2.76,France,3346,duplicate_conflicting
+T00003491,2026-01-07,C008007,Card Online,Travel,96.37,Completed,,438,44,0,0,-0.29,Germany,3492,negative_fee
+T00003584,2026-01-07,C004242,Card Present,Entertainment,21.21,Completed,,742,150,0,0,0.14,Ireland,3585,risk_out_of_range
+T00003598,2026-01-07,C009650,Card Present,Healthcare,153.85,Completed,,1297,150,0,0,0.41,Ireland,3599,risk_out_of_range
+T00002861,2026-01-08,C000908,Bank Transfer,Crypto Exchange,519.94,Completed,,1314,36,0,0,0.2,UK,3684,duplicate_conflicting
+T00003821,N/A,C003774,Card Online,Travel,1099.79,Completed,,1001,49,0,0,2.3,UK,3822,invalid_date
+T00003858,2026-01-08,C001613,Card Online,Electronics,190.52,Completed,,968,49,Y,0,0.48,Germany,3859,invalid_alert_flag
+T00000511,2026-01-08,C007838,Mobile Wallet,Dining,12.61,Completed,,585,23,0,0,0.09,UK,3863,duplicate_conflicting
+T00004130,bad-date,C005501,Card Online,Gambling,46.04,Completed,,1238,53,0,0,0.19,UK,4131,invalid_date
+T00004254,2026-01-09,C001729,Mobile Wallet,Dining,26.97,Declined,Insufficient Funds,577,101,0,0,0.0,UK,4255,risk_out_of_range
+T00004266,2026-01-09,C000610,Card Present,Fashion,55.79,Completed,,1106,-5,0,0,0.21,UK,4267,risk_out_of_range
+T00004275,2026-01-09,C007821,Bank Transfer,Travel,1069.39,Completed,,1742,120,0,0,0.2,UK,4276,risk_out_of_range
+T00002066,2026-01-09,C010453,Mobile Wallet,Dining,30.38,Completed,,1041,15,0,0,0.14,Ireland,4277,duplicate_conflicting
+T00004335,2026-01-09,C004049,Direct Debit,Utilities,59.58,Completed,,1621,-5,0,0,0.15,Ireland,4336,risk_out_of_range
+T00004445,2026-01-09,C008678,Card Present,Dining,59.8,Completed,,355,29,0,-1,0.22,Germany,4446,invalid_fraud_flag
+T00004477,2026-01-09,C009163,Card Present,Dining,21.82,Completed,,-1,29,0,0,0.14,UK,4478,negative_time
+T00004983,2026-01-10,C001803,Mobile Wallet,Entertainment,28.9,Completed,,787,150,0,0,0.14,Germany,4984,risk_out_of_range
+T00004102,2026-01-10,C008409,Bank Transfer,Utilities,141.33,Completed,,2258,30,0,0,0.2,UK,5027,duplicate_conflicting
+T00005155,2026-01-10,C009851,Card Online,Fashion,61.75,Completed,,1509,999,0,0,0.22,Germany,5156,risk_out_of_range
+T00005174,2026-01-11,C007662,Card Online,Fashion,83.99,Completed,,-1,50,0,0,0.27,Germany,5175,negative_time
+T00000270,2026-01-11,C008571,Card Present,Healthcare,41.84,Completed,,910,20,0,0,0.18,UK,5199,duplicate_conflicting
+T00005208,2026-01-11,C002333,Card Online,Entertainment,29.27,Completed,,-1,29,0,0,0.16,Germany,5209,negative_time
+T00005348,2026-01-11,C001869,Card Online,Groceries,12.97,Completed,,810,999,0,0,0.13,UK,5349,risk_out_of_range
+T00005459,2026-01-11,C004443,Card Online,Entertainment,33.34,Completed,,-1,15,0,0,0.17,UK,5460,negative_time
+T00005523,2026-01-11,C007268,Card Present,Groceries,60.26,Completed,,-1,5,0,0,0.22,France,5524,negative_time
+T00005528,2026-01-11,C004815,Card Online,Groceries,38.97,Completed,,-1,62,1,1,0.18,France,5529,negative_time
+T00005642,N/A,C007952,Card Present,Healthcare,23.78,Completed,,1045,13,0,0,0.15,UK,5643,invalid_date
+T00005673,2026-13-05,C012490,Card Present,Groceries,53.54,Completed,,347,17,0,0,0.21,Germany,5674,invalid_date
+T00005707,2026-01-12,C003006,Direct Debit,Utilities,48.33,Declined,Insufficient Funds,1670,0,0,0,-0.1,UK,5708,negative_fee
+T00005786,2026-01-12,C009992,Card Present,Healthcare,70.67,Completed,,-1,5,0,0,0.24,France,5787,negative_time
+T00005961,2026-01-12,C004962,Card Online,Travel,245.57,Completed,,554,101,0,0,0.59,Ireland,5962,risk_out_of_range
+T00005979,2026-01-12,C003490,Card Present,Fashion,69.81,Completed,,503,150,0,0,0.24,UK,5980,risk_out_of_range
+T00005993,2026-01-12,C013925,Card Online,Entertainment,40.76,Completed,,893,-5,0,1,0.18,Ireland,5994,risk_out_of_range
+T00005781,2026-01-12,C013302,Card Online,Entertainment,25.02,Completed,,593,22,0,0,0.15,UK,6081,duplicate_conflicting
+T00006300,2026-01-13,C013731,Card Present,Fashion,168.39,Completed,,378,9,2,0,0.44,UK,6301,invalid_alert_flag
+T00006358,2026-01-13,C003788,Bank Transfer,Crypto Exchange,217.81,Completed,,3706,999,0,0,0.2,Ireland,6359,risk_out_of_range
+T00006743,2026-01-14,C011502,Card Online,Travel,554.48,Completed,,-1,29,0,0,1.21,Germany,6744,negative_time
+T00006792,2026-01-14,C006104,Direct Debit,Utilities,184.45,Completed,,4915,150,0,0,0.15,Germany,6793,risk_out_of_range
+T00006886,2026-13-05,C007273,Card Present,Healthcare,23.88,Completed,,360,24,0,0,0.15,UK,6887,invalid_date
+T00006964,2026-01-14,C012299,Bank Transfer,Crypto Exchange,2013.09,Completed,,1427,150,0,0,0.2,UK,6965,risk_out_of_range
+T00007143,2026-01-14,C002916,Card Online,Gambling,62.55,Completed,,-1,33,0,0,0.23,France,7144,negative_time
+T00002184,2026-01-14,C004241,Mobile Wallet,Dining,46.6,Declined,Issuer Decline,1170,31,0,0,0.0,Ireland,7170,duplicate_conflicting
+T00007201,2026-01-14,C006673,Direct Debit,Utilities,61.26,Completed,,2292,150,0,0,0.15,UK,7202,risk_out_of_range
+T00007230,2026-01-14,C003556,Card Online,Utilities,128.86,Completed,,483,39,0,0,-0.36,France,7231,negative_fee
+T00007362,2026-01-15,C002321,Bank Transfer,Crypto Exchange,7170.63,Completed,,1075,150,0,1,0.2,Ireland,7363,risk_out_of_range
+T00007370,2026-13-05,C000291,Mobile Wallet,Entertainment,19.62,Completed,,658,30,0,0,0.11,Germany,7371,invalid_date
+T00004424,2026-01-15,C013658,Card Online,Fashion,9.26,Completed,,1094,34,0,0,0.12,France,7544,duplicate_conflicting
+T00007562,2026-01-15,C003101,Card Online,Groceries,101.9,Completed,,552,-5,0,0,0.3,UK,7563,risk_out_of_range
+T00007675,bad-date,C012536,Card Online,Groceries,112.62,Completed,,758,33,0,0,0.33,Ireland,7676,invalid_date
+T00007725,2026-01-15,C001763,Direct Debit,Utilities,110.1,Completed,,-1,16,0,0,0.15,UK,7726,negative_time
+T00005570,2026-01-15,C011166,Card Present,Dining,22.45,Completed,,579,27,0,0,0.14,UK,7779,duplicate_conflicting
+T00007830,2026-01-16,C003190,Direct Debit,Utilities,74.65,Unknown,,1707,17,0,0,0.15,Germany,7831,invalid_status
+T00007135,2026-01-16,C003983,Mobile Wallet,Fashion,38.39,Completed,,555,28,0,0,0.17,France,7904,duplicate_conflicting
+T00007925,2026-01-16,C005676,Direct Debit,Utilities,86.35,Completed,,1639,120,0,0,0.15,France,7926,risk_out_of_range
+T00007957,2026-01-16,C002242,Mobile Wallet,Travel,304.8,Completed,,-1,30,0,0,0.96,UK,7958,negative_time
+T00007992,2026-01-16,C009968,Card Present,Dining,29.14,Completed,,506,150,0,0,0.16,UK,7993,risk_out_of_range
+T00008121,2026-01-16,C007217,Card Present,Dining,71.89,Failed,Technical Error,621,35,0,0,-0.1,France,8122,negative_fee
+T00008186,bad-date,C003284,Bank Transfer,Crypto Exchange,2845.69,Completed,,1335,51,0,0,0.2,France,8187,invalid_date
+T00008254,2026-01-16,C004781,Card Present,Dining,43.19,Completed,,-1,32,0,0,0.19,France,8255,negative_time
+T00003600,2026-01-17,C013911,Card Present,Groceries,38.91,Completed,,912,19,0,0,0.18,UK,8531,duplicate_conflicting
+T00008628,2026-01-17,C008377,Card Online,Fashion,96.05,Completed,,-1,33,0,0,0.29,UK,8629,negative_time
+T00008641,2026-01-17,C002347,Card Present,Healthcare,52.4,Completed,,849,101,0,0,0.2,UK,8642,risk_out_of_range
+T00008654,31/02/2026,C002712,Card Online,Groceries,46.71,Completed,,933,32,0,0,0.19,France,8655,invalid_date
+T00008697,2026-01-17,C002152,Card Online,Groceries,54.53,Unknown,,1239,47,0,0,0.21,UK,8698,invalid_status
+T00008783,bad-date,C005092,Direct Debit,Healthcare,35.65,Completed,,4633,18,0,0,0.15,Germany,8784,invalid_date
+T00008837,N/A,C012996,Bank Transfer,Crypto Exchange,93.91,Completed,,1963,50,0,0,0.2,UK,8838,invalid_date
+T00009068,2026-13-05,C013017,Card Online,Crypto Exchange,1026.38,Reversed,Customer Dispute,1349,46,0,0,2.15,Germany,9069,invalid_date
+T00009087,2026-01-18,C005420,Card Online,Fashion,54.21,Completed,,-1,34,0,0,0.21,Ireland,9088,negative_time
+T00009159,2026-01-18,C004135,Card Present,Dining,15.48,Completed,,685,6,0,0,-0.13,UK,9160,negative_fee
+T00009166,N/A,C003103,Direct Debit,Healthcare,22.01,Completed,,1361,0,0,0,0.15,UK,9167,invalid_date
+T00009193,2026-01-18,C009154,Card Online,Utilities,134.27,Failed,Technical Error,739,27,0,0,-0.1,France,9194,negative_fee
+T00009299,2026-01-19,C010131,Card Present,Dining,46.51,Completed,,301,101,0,0,0.19,UK,9300,risk_out_of_range
+T00009669,2026-01-19,C009836,Card Present,Entertainment,9.01,Completed,,498,-5,0,0,0.12,Germany,9670,risk_out_of_range
+T00009798,31/02/2026,C000511,Card Present,Dining,54.64,Completed,,637,26,0,0,0.21,UK,9799,invalid_date
+T00009948,2026-01-20,C003280,Direct Debit,Healthcare,59.92,Completed,,-1,2,0,0,0.15,France,9949,negative_time
+T00010120,2026-01-20,C004397,Card Present,Groceries,90.67,Completed,,549,20,0,0,-0.28,France,10121,negative_fee
+T00010281,2026-01-20,C013469,Card Online,Entertainment,20.09,Completed,,964,101,0,0,0.14,Ireland,10282,risk_out_of_range
+T00010283,bad-date,C002055,Card Present,Gambling,63.21,Completed,,394,38,0,0,0.23,UK,10284,invalid_date
+T00010528,bad-date,C001072,Card Online,Travel,1259.68,Completed,,636,46,0,0,2.62,UK,10529,invalid_date
+T00010534,bad-date,C008135,Bank Transfer,Crypto Exchange,311.03,Completed,,1377,39,0,0,0.2,UK,10535,invalid_date
+T00010594,2026-01-21,C007364,Card Present,Groceries,46.5,Completed,,-1,21,0,0,0.19,France,10595,negative_time
+T00010604,31/02/2026,C013459,Card Online,Travel,243.42,Completed,,826,32,0,0,0.59,UK,10605,invalid_date
+T00010649,2026-01-21,C003469,Card Present,Groceries,98.14,Reversed,Customer Dispute,-1,21,0,0,0.3,UK,10650,negative_time
+T00010730,2026-01-21,C005797,Card Present,Healthcare,38.68,Completed,,1229,999,0,0,0.18,Germany,10731,risk_out_of_range
+T00010806,2026-01-21,C005097,Bank Transfer,Healthcare,85.52,Completed,,-1,46,0,0,0.2,UK,10807,negative_time
+T00011065,2026-01-22,C013739,Bank Transfer,Utilities,199.7,Completed,,-1,17,0,0,0.2,UK,11066,negative_time
+T00011107,bad-date,C008492,Mobile Wallet,Fashion,87.19,Completed,,275,31,0,0,0.31,UK,11108,invalid_date
+T00011133,2026-01-22,C013073,Bank Transfer,Utilities,99.66,Completed,,-1,16,0,0,0.2,Germany,11134,negative_time
+T00011143,2026-01-22,C000870,Card Online,Electronics,328.6,Completed,,969,120,1,1,0.76,UK,11144,risk_out_of_range
+T00011197,bad-date,C000088,Card Online,Fashion,109.42,Completed,,753,31,0,0,0.32,UK,11198,invalid_date
+T00011243,bad-date,C008780,Card Online,Electronics,402.47,Declined,Limit Exceeded,1606,31,0,0,0.0,France,11244,invalid_date
+T00002875,2026-01-22,C004340,Card Online,Fashion,50.62,Completed,,497,30,0,0,0.2,UK,11355,duplicate_conflicting
+T00011376,2026-01-22,C011030,Card Online,Travel,813.41,Completed,,590,-5,0,0,1.73,UK,11377,risk_out_of_range
+T00009871,2026-01-22,C013942,Card Present,Gambling,64.47,Completed,,1475,31,0,0,0.23,UK,11445,duplicate_conflicting
+T00011500,2026-01-22,C007869,Card Online,Groceries,106.43,Completed,,-1,23,0,0,0.31,UK,11501,negative_time
+T00011560,2026-01-23,C008996,Card Present,Groceries,25.96,Completed,,877,14,0,0,-0.15,Germany,11561,negative_fee
+T00011588,2026-01-23,C009932,Card Present,Groceries,22.18,Completed,,618,101,0,0,0.14,UK,11589,risk_out_of_range
+T00011944,bad-date,C001003,Card Online,Travel,108.89,Completed,,1278,11,0,0,0.32,France,11945,invalid_date
+T00011974,2026-01-23,C012912,Card Present,Electronics,335.51,Completed,,637,999,0,0,0.77,UK,11975,risk_out_of_range
+T00011986,2026-01-23,C012215,Card Present,Healthcare,13.54,Completed,,490,150,0,0,0.13,UK,11987,risk_out_of_range
+T00012029,2026-02-30,C011405,Card Present,Healthcare,52.99,Completed,,621,17,0,0,0.21,Ireland,12030,invalid_date
+T00012131,2026-01-24,C006406,Bank Transfer,Utilities,161.08,Completed,,3290,101,0,0,0.2,UK,12132,risk_out_of_range
+T00012345,bad-date,C002605,Bank Transfer,Utilities,226.2,Completed,,1069,43,0,0,0.2,UK,12346,invalid_date
+T00010819,2026-01-24,C007749,Bank Transfer,Healthcare,232.12,Completed,,3842,9,0,0,0.2,France,12457,duplicate_conflicting
+T00012542,2026-02-30,C008211,Bank Transfer,Crypto Exchange,663.65,Completed,,1393,28,0,0,0.2,Germany,12543,invalid_date
+T00002233,2026-01-25,C013616,Card Online,Dining,26.69,Completed,,1024,35,0,0,0.15,UK,12748,duplicate_conflicting
+T00012875,2026-01-25,C010762,Card Present,Dining,23.79,Declined,Suspected Fraud,432,120,1,1,0.0,UK,12876,risk_out_of_range
+T00009381,2026-01-25,C000698,Card Online,Fashion,126.77,Completed,,687,21,0,0,0.35,France,12997,duplicate_conflicting
+T00013051,2026-01-25,C003155,Card Present,Groceries,20.25,Completed,,1116,120,0,0,0.14,UK,13052,risk_out_of_range
+T00013126,2026-13-05,C003601,Card Online,Entertainment,30.81,Completed,,1173,37,0,0,0.16,UK,13127,invalid_date
+T00002636,2026-01-26,C002666,Card Online,Gambling,14.79,Completed,,904,50,0,0,0.13,Germany,13306,duplicate_conflicting
+T00013392,2026-01-26,C008629,Card Present,Fashion,60.41,Completed,,-1,4,0,0,0.22,Ireland,13393,negative_time
+T00013427,2026-01-26,C012884,Card Online,Fashion,105.96,Completed,,1551,12,0,Y,0.31,Germany,13428,invalid_fraud_flag
+T00013500,31/02/2026,C004808,Card Present,Groceries,43.07,Completed,,610,33,0,0,0.19,France,13501,invalid_date
+T00005918,2026-01-26,C001377,Bank Transfer,Electronics,520.8,Completed,,1958,47,0,0,0.2,UK,13516,duplicate_conflicting
+T00013517,2026-01-26,C008057,Direct Debit,Entertainment,19.78,Completed,,-1,10,0,0,0.15,UK,13518,negative_time
+T00013876,2026-13-05,C008919,Card Present,Groceries,36.96,Completed,,732,11,0,0,0.17,Ireland,13877,invalid_date
+T00014013,bad-date,C005447,Card Online,Groceries,30.11,Completed,,299,35,0,0,0.16,UK,14014,invalid_date
+T00014044,2026-01-27,C008015,Bank Transfer,Healthcare,83.22,Completed,,1649,999,0,0,0.2,Germany,14045,risk_out_of_range
+T00014056,2026-01-27,C012985,Card Online,Groceries,89.26,Declined,Insufficient Funds,-1,28,0,0,0.0,France,14057,negative_time
+T00014160,2026-13-05,C009008,Bank Transfer,Travel,4343.29,Completed,,2954,18,0,0,0.2,UK,14161,invalid_date
+T00014208,2026-01-27,C003967,Bank Transfer,Crypto Exchange,566.06,Completed,,831,-5,0,0,0.2,UK,14209,risk_out_of_range
+T00014222,2026-01-27,C001691,Mobile Wallet,Dining,17.55,Completed,,-1,15,0,0,0.1,UK,14223,negative_time
+T00011045,2026-01-27,C003961,Card Online,Electronics,407.57,Completed,,1191,40,0,0,0.92,Germany,14250,duplicate_conflicting
+T00014360,2026-01-27,C006426,Card Online,Healthcare,88.6,Completed,,580,-5,0,0,0.28,France,14361,risk_out_of_range
+T00014417,2026-01-27,C002602,Card Online,Dining,40.69,Completed,,-1,17,0,0,0.18,Germany,14418,negative_time
+T00001507,2026-01-28,C007811,Bank Transfer,Travel,1466.85,Completed,,1438,57,0,0,0.2,France,14530,duplicate_conflicting
+T00014707,2026-01-28,C004669,Card Online,Travel,1338.3,Completed,,914,-5,0,0,2.78,UK,14708,risk_out_of_range
+T00014850,2026-13-05,C012200,Bank Transfer,Crypto Exchange,117.04,Completed,,1174,48,0,0,0.2,UK,14851,invalid_date
+T00015166,2026-13-05,C007955,Card Present,Electronics,1304.15,Completed,,354,44,0,0,2.71,Germany,15167,invalid_date
+T00015292,bad-date,C010501,Card Online,Gambling,5.79,Completed,,906,23,0,0,0.11,France,15293,invalid_date
+T00015335,2026-01-29,C009248,Card Present,Groceries,57.01,Completed,,221,16,0,0,-0.21,UK,15336,negative_fee
+T00015588,2026-02-30,C007403,Card Online,Travel,185.68,Completed,,578,32,0,0,0.47,UK,15589,invalid_date
+T00015602,bad-date,C005254,Card Present,Fashion,62.63,Completed,,414,28,0,0,0.23,France,15603,invalid_date
+T00015676,2026-01-29,C003812,Mobile Wallet,Groceries,8.28,Completed,,-1,10,0,0,0.07,France,15677,negative_time
+T00015823,2026-01-30,C008571,Card Online,Fashion,133.39,Completed,,-1,39,0,0,0.37,UK,15824,negative_time
+T00015883,31/02/2026,C003066,Direct Debit,Utilities,89.99,Completed,,979,7,0,0,0.15,UK,15884,invalid_date
+T00016050,2026-01-30,C001045,Card Online,Travel,57.3,Completed,,-1,18,0,0,0.21,UK,16051,negative_time
+T00016062,2026-01-30,C004793,Card Online,Fashion,36.77,Reversed,Merchant Refund,-1,32,0,0,0.17,UK,16063,negative_time
+T00016235,2026-01-30,C007141,Card Online,Electronics,154.31,Completed,,-1,33,0,0,0.41,UK,16236,negative_time
+T00016337,bad-date,C007127,Direct Debit,Utilities,77.03,Completed,,1986,9,0,0,0.15,Germany,16338,invalid_date
+T00016392,2026-01-31,C005627,Bank Transfer,Healthcare,81.29,Unknown,,4366,11,0,0,0.2,France,16393,invalid_status
+T00016467,2026-01-31,C013191,Card Present,Healthcare,56.6,Completed,,-1,0,0,0,0.21,UK,16468,negative_time
+T00016537,2026-01-31,C006247,Card Online,Entertainment,15.12,Completed,,372,10,Y,0,0.13,France,16538,invalid_alert_flag
+T00016561,2026-01-31,C006594,Direct Debit,Healthcare,42.15,Unknown,,2300,20,0,0,0.15,UK,16562,invalid_status
+T00016587,bad-date,C000915,Card Present,Entertainment,25.16,Completed,,519,14,0,0,0.15,UK,16588,invalid_date
+T00016676,2026-01-31,C009813,Direct Debit,Healthcare,172.72,Completed,,1951,-5,0,0,0.15,Germany,16677,risk_out_of_range
+T00016709,2026-01-31,C001892,Card Present,Dining,16.31,Completed,,476,20,-1,0,0.13,UK,16710,invalid_alert_flag
+T00016724,2026-01-31,C013025,Bank Transfer,Healthcare,315.26,Completed,,-1,15,0,0,0.2,UK,16725,negative_time
+T00016874,2026-02-01,C010688,Bank Transfer,Electronics,1915.47,Completed,,-1,54,0,0,0.2,UK,16875,negative_time
+T00017062,2026-02-01,C013947,Bank Transfer,Utilities,167.87,Failed,Insufficient Funds,-1,39,0,0,0.0,Germany,17063,negative_time
+T00012832,2026-02-01,C000021,Card Online,Dining,24.92,Completed,,978,36,0,0,0.15,UK,17092,duplicate_conflicting
+T00017123,2026-02-01,C002026,Bank Transfer,Utilities,203.43,Completed,,-1,12,0,0,0.2,Ireland,17124,negative_time
+T00017130,N/A,C001196,Direct Debit,Utilities,105.1,Completed,,2668,15,0,0,0.15,UK,17131,invalid_date
+T00017164,2026-02-01,C012286,Card Present,Dining,17.92,Completed,,495,999,0,0,0.14,Ireland,17165,risk_out_of_range
+T00017292,bad-date,C008004,Card Online,Crypto Exchange,2884.77,Completed,,504,50,0,0,5.87,UK,17293,invalid_date
+T00017602,N/A,C005325,Card Present,Fashion,151.24,Completed,,1136,25,0,0,0.4,France,17603,invalid_date
+T00017701,2026-02-02,C004013,Card Present,Groceries,26.57,Completed,,420,20,2,0,0.15,France,17702,invalid_alert_flag
+T00018025,2026-02-03,C006971,Direct Debit,Utilities,101.88,Unknown,,3601,18,0,0,0.15,UK,18026,invalid_status
+T00018172,bad-date,C008173,Bank Transfer,Healthcare,61.74,Completed,,4949,48,0,0,0.2,Germany,18173,invalid_date
+T00018188,2026-02-03,C005291,Card Online,Travel,262.98,Completed,,673,999,0,0,0.63,Germany,18189,risk_out_of_range
+T00018217,2026-02-03,C001740,Card Present,Fashion,49.41,Completed,,525,999,0,0,0.2,UK,18218,risk_out_of_range
+T00018245,2026-02-03,C002087,Bank Transfer,Crypto Exchange,1576.87,Completed,,5366,999,0,0,0.2,UK,18246,risk_out_of_range
+T00018257,2026-02-03,C004206,Card Present,Travel,635.13,Unknown,,923,17,0,0,1.37,France,18258,invalid_status
+T00018311,2026-02-04,C012089,Bank Transfer,Utilities,246.56,Declined,Limit Exceeded,1319,999,0,0,0.0,Ireland,18312,risk_out_of_range
+T00018395,2026-02-04,C008751,Bank Transfer,Travel,703.98,Completed,,-1,19,0,0,0.2,Ireland,18396,negative_time
+T00018486,2026-02-04,C008383,Card Present,Entertainment,22.51,Completed,,-1,8,0,0,0.15,UK,18487,negative_time
+T00018769,2026-02-04,C003752,Card Present,Groceries,58.03,Completed,,727,101,0,0,0.22,Germany,18770,risk_out_of_range
+T00018917,2026-02-05,C000775,Card Present,Groceries,37.27,Completed,,-1,10,0,0,0.17,France,18918,negative_time
+T00018950,2026-13-05,C013183,Bank Transfer,Electronics,100.87,Completed,,2861,23,0,0,0.2,Germany,18951,invalid_date
+T00019002,2026-02-05,C000866,Card Present,Electronics,384.25,Completed,,826,22,0,2,0.87,Ireland,19003,invalid_fraud_flag
+T00019094,2026-02-05,C006052,Card Present,Fashion,26.75,Completed,,951,999,0,0,0.15,France,19095,risk_out_of_range
+T00000211,2026-02-05,C000162,Card Present,Dining,42.67,Completed,,537,36,0,0,0.19,UK,19155,duplicate_conflicting
+T00019243,2026-02-05,C011487,Card Present,Electronics,291.38,Completed,,-1,36,0,0,0.68,Germany,19244,negative_time
+T00019570,2026-02-06,C013383,Card Present,Healthcare,77.29,Completed,,-1,32,0,0,0.25,Ireland,19571,negative_time
+T00019605,2026-02-06,C006496,Card Online,Fashion,22.83,Completed,,1595,25,Y,0,0.15,Ireland,19606,invalid_alert_flag
+T00019636,bad-date,C012722,Mobile Wallet,Dining,32.65,Completed,,479,4,0,0,0.15,Germany,19637,invalid_date
+T00019700,2026-02-06,C009990,Direct Debit,Utilities,91.32,Completed,,-1,9,0,0,0.15,France,19701,negative_time
+T00019733,2026-02-06,C013548,Card Online,Electronics,332.93,Completed,,1802,24,0,0,-0.77,Germany,19734,negative_fee
+T00019822,2026-02-06,C009916,Direct Debit,Utilities,82.88,Completed,,-1,20,0,0,0.15,Ireland,19823,negative_time
+T00019895,2026-02-06,C001682,Bank Transfer,Crypto Exchange,4322.24,Completed,,-1,69,1,0,0.2,UK,19896,negative_time
+T00019901,2026-02-06,C007344,Bank Transfer,Dining,125.36,Declined,Insufficient Funds,-1,27,0,0,0.0,France,19902,negative_time
+T00019526,2026-02-07,C002541,Mobile Wallet,Electronics,503.44,Completed,,1318,36,0,0,1.56,France,20054,duplicate_conflicting
+T00003108,2026-02-07,C003449,Card Present,Electronics,571.7,Completed,,266,33,0,0,1.24,UK,20091,duplicate_conflicting
+T00009698,2026-02-07,C011629,Direct Debit,Healthcare,65.31,Completed,,9152,19,0,0,0.15,Germany,20156,duplicate_conflicting
+T00020218,2026-02-07,C006728,Card Online,Travel,201.99,Completed,,684,999,0,0,0.5,Germany,20219,risk_out_of_range
+T00019465,2026-02-07,C005252,Card Online,Fashion,32.43,Completed,,1584,44,0,0,0.16,UK,20249,duplicate_conflicting
+T00020340,2026-02-07,C005416,Mobile Wallet,Dining,34.28,Completed,,727,101,0,0,0.15,Germany,20341,risk_out_of_range
+T00020467,2026-02-08,C004354,Mobile Wallet,Electronics,116.06,Unknown,,1651,35,0,0,0.4,Ireland,20468,invalid_status
+T00020597,2026-02-08,C013212,Card Online,Groceries,15.85,Unknown,,396,20,0,0,0.13,France,20598,invalid_status
+T00020698,2026-02-08,C000402,Direct Debit,Utilities,77.84,Completed,,-1,27,0,0,0.15,UK,20699,negative_time
+T00020707,2026-02-08,C000292,Bank Transfer,Travel,1886.02,Completed,,1015,37,0,Y,0.2,France,20708,invalid_fraud_flag
+T00020740,2026-02-08,C012198,Card Online,Electronics,216.27,Completed,,398,40,0,2,0.53,UK,20741,invalid_fraud_flag
+T00020846,2026-02-08,C004039,Direct Debit,Utilities,97.82,Completed,,-1,27,0,0,0.15,UK,20847,negative_time
+T00020906,bad-date,C004276,Card Online,Fashion,148.0,Completed,,1394,33,0,0,0.4,Germany,20907,invalid_date
+T00021009,2026-02-09,C013844,Bank Transfer,Healthcare,75.34,Completed,,-1,39,0,0,0.2,Germany,21010,negative_time
+T00021046,2026-02-09,C012829,Card Online,Groceries,18.59,Completed,,1312,22,0,0,-0.14,Germany,21047,negative_fee
+T00021470,2026-02-10,C006273,Card Online,Travel,129.48,Completed,,538,33,0,2,0.36,Ireland,21471,invalid_fraud_flag
+T00021484,2026-02-10,C012101,Card Present,Travel,284.56,Completed,,-1,24,0,0,0.67,UK,21485,negative_time
+T00021819,bad-date,C005670,Mobile Wallet,Dining,34.68,Completed,,415,16,0,0,0.15,Germany,21820,invalid_date
+T00021835,2026-02-10,C001430,Card Online,Travel,503.69,Completed,,558,31,0,0,-1.11,Ireland,21836,negative_fee
+T00021911,2026-13-05,C004610,Card Present,Fashion,49.44,Completed,,1455,27,0,0,0.2,Germany,21912,invalid_date
+T00021952,2026-13-05,C003073,Card Present,Healthcare,69.19,Completed,,462,32,0,0,0.24,UK,21953,invalid_date
+T00022037,2026-02-11,C008317,Card Online,Fashion,37.44,Completed,,1463,40,0,0,-0.17,France,22038,negative_fee
+T00022076,2026-02-11,C010868,Direct Debit,Utilities,71.61,Completed,,885,8,0,-1,0.15,Germany,22077,invalid_fraud_flag
+T00010434,2026-02-11,C005525,Card Present,Groceries,52.16,Completed,,454,25,0,0,0.2,Germany,22214,duplicate_conflicting
+T00022272,2026-02-11,C004966,Bank Transfer,Crypto Exchange,209.57,Completed,,-1,55,0,0,0.2,UK,22273,negative_time
+T00022276,2026-02-11,C000389,Card Present,Healthcare,46.84,Unknown,,982,22,0,0,0.19,Germany,22277,invalid_status
+T00022288,bad-date,C001327,Card Online,Crypto Exchange,143.39,Completed,,884,41,0,0,0.39,UK,22289,invalid_date
+T00019768,2026-02-11,C011004,Card Present,Groceries,46.18,Completed,,1057,37,0,0,0.19,Germany,22290,duplicate_conflicting
+T00022449,bad-date,C011764,Card Present,Healthcare,84.19,Completed,,423,8,0,0,0.27,Ireland,22450,invalid_date
+T00006236,2026-02-12,C000352,Card Present,Travel,57.37,Completed,,1051,21,0,0,0.21,Ireland,22610,duplicate_conflicting
+T00022931,2026-13-05,C006882,Card Online,Travel,182.08,Completed,,1139,34,0,0,0.46,UK,22932,invalid_date
+T00022977,2026-02-12,C011004,Bank Transfer,Travel,731.55,Completed,,-1,36,0,0,0.2,Germany,22978,negative_time
+T00023033,2026-02-12,C006992,Card Present,Healthcare,65.67,Completed,,742,10,0,0,-0.23,France,23034,negative_fee
+T00023035,2026-02-12,C007283,Direct Debit,Utilities,172.22,Completed,,-1,0,0,0,0.15,Germany,23036,negative_time
+T00023062,2026-02-12,C008779,Card Present,Fashion,23.1,Completed,,581,999,0,0,0.15,Germany,23063,risk_out_of_range
+T00022731,2026-02-12,C004276,Bank Transfer,Travel,858.38,Completed,,785,36,0,0,0.2,Germany,23080,duplicate_conflicting
+T00023316,2026-02-13,C002526,Direct Debit,Entertainment,13.59,Unknown,,3657,20,0,0,0.15,Ireland,23317,invalid_status
+T00023418,2026-02-13,C013806,Card Online,Healthcare,43.62,Completed,,710,999,0,0,0.19,UK,23419,risk_out_of_range
+T00023431,N/A,C008608,Card Present,Dining,25.9,Completed,,292,0,0,0,0.15,Ireland,23432,invalid_date
+T00023450,2026-02-13,C013909,Card Present,Healthcare,23.07,Completed,,-1,20,0,0,0.15,UK,23451,negative_time
+T00023645,2026-02-14,C013611,Card Online,Electronics,132.2,Completed,,1405,-5,0,0,0.36,UK,23646,risk_out_of_range
+T00023652,2026-13-05,C007097,Card Online,Travel,97.37,Completed,,436,32,0,0,0.29,UK,23653,invalid_date
+T00009495,2026-02-14,C005437,Bank Transfer,Electronics,1057.15,Declined,Issuer Decline,4132,64,1,0,0.0,UK,23697,duplicate_conflicting
+T00013351,2026-02-14,C005052,Card Present,Groceries,29.16,Completed,,838,19,0,0,0.16,UK,23798,duplicate_conflicting
+T00023804,bad-date,C007204,Direct Debit,Utilities,188.1,Completed,,5286,19,0,0,0.15,France,23805,invalid_date
+T00023940,2026-02-14,C001285,Bank Transfer,Crypto Exchange,487.66,Completed,,-1,51,0,0,0.2,UK,23941,negative_time
+T00024063,2026-02-14,C011626,Card Present,Travel,772.75,Completed,,-1,26,0,0,1.65,UK,24064,negative_time
+T00024156,2026-02-15,C005286,Card Present,Dining,21.2,Unknown,,593,3,0,0,0.14,Ireland,24157,invalid_status
+T00024246,2026-02-15,C002931,Direct Debit,Utilities,124.83,Completed,,-1,12,0,0,0.15,UK,24247,negative_time
+T00015559,2026-02-15,C001000,Mobile Wallet,Entertainment,28.52,Completed,,747,31,0,0,0.14,France,24285,duplicate_conflicting
+T00001461,2026-02-15,C005549,Card Present,Fashion,17.84,Completed,,385,20,0,0,0.14,Ireland,24306,duplicate_conflicting
+T00024583,2026-02-16,C004321,Card Online,Travel,2026.08,Completed,,317,41,0,0,-4.15,UK,24584,negative_fee
+T00024977,2026-02-16,C002811,Card Present,Electronics,134.41,Completed,,439,999,0,0,0.37,UK,24978,risk_out_of_range
+T00025023,N/A,C005082,Bank Transfer,Travel,511.48,Completed,,3241,14,0,0,0.2,France,25024,invalid_date
+T00025035,2026-02-16,C006027,Card Present,Healthcare,81.64,Completed,,-1,29,0,0,0.26,Germany,25036,negative_time
+T00020031,2026-02-16,C004879,Card Present,Groceries,59.38,Completed,,654,30,0,0,0.22,UK,25047,duplicate_conflicting
+T00025100,2026-02-17,C005874,Direct Debit,Utilities,72.56,Completed,,2977,120,0,0,0.15,UK,25101,risk_out_of_range
+T00025297,2026-02-17,C005385,Bank Transfer,Electronics,464.39,Completed,,3253,38,0,-1,0.2,Ireland,25298,invalid_fraud_flag
+T00025346,2026-13-05,C011037,Card Present,Dining,10.55,Completed,,461,34,0,0,0.12,UK,25347,invalid_date
+T00025389,2026-02-17,C000570,Mobile Wallet,Dining,40.75,Unknown,,478,12,0,0,0.17,UK,25390,invalid_status
+T00025401,2026-13-05,C004319,Card Online,Gambling,113.19,Completed,,581,41,0,0,0.33,UK,25402,invalid_date
+T00025507,2026-02-30,C008284,Card Present,Dining,40.15,Completed,,1653,36,0,0,0.18,UK,25508,invalid_date
+T00025517,2026-02-17,C000002,Card Online,Electronics,215.49,Failed,Technical Error,3577,101,0,0,0.0,Germany,25518,risk_out_of_range
+T00025556,bad-date,C010650,Card Present,Electronics,562.14,Completed,,975,53,0,0,1.22,Germany,25557,invalid_date
+T00025605,2026-13-05,C011729,Bank Transfer,Travel,175.87,Completed,,1195,39,0,0,0.2,UK,25606,invalid_date
+T00026074,2026-02-18,C013899,Bank Transfer,Healthcare,35.83,Completed,,2126,150,0,0,0.2,France,26075,risk_out_of_range
+T00026130,2026-02-18,C008631,Card Online,Electronics,239.63,Completed,,229,39,0,0,-0.58,Germany,26131,negative_fee
+T00026204,2026-02-30,C007208,Bank Transfer,Healthcare,116.83,Completed,,2165,30,0,0,0.2,Ireland,26205,invalid_date
+T00019507,2026-02-18,C007752,Card Present,Groceries,14.6,Failed,Technical Error,520,10,0,0,0.0,France,26227,duplicate_conflicting
+T00026245,2026-02-19,C005290,Card Online,Electronics,209.32,Completed,,1421,17,0,0,-0.52,France,26246,negative_fee
+T00026391,2026-02-19,C012296,Card Present,Groceries,42.05,Completed,,-1,7,0,0,0.18,UK,26392,negative_time
+T00026448,2026-02-19,C002487,Card Present,Groceries,23.36,Completed,,-1,22,0,0,0.15,France,26449,negative_time
+T00026555,2026-02-19,C005329,Card Present,Groceries,47.2,Unknown,,886,18,0,0,0.19,Germany,26556,invalid_status
+T00026599,2026-02-19,C005273,Card Online,Travel,670.29,Declined,Suspected Fraud,2327,999,1,0,0.0,UK,26600,risk_out_of_range
+T00026625,bad-date,C005970,Bank Transfer,Healthcare,194.54,Completed,,1264,30,0,0,0.2,UK,26626,invalid_date
+T00026686,bad-date,C011874,Card Online,Gambling,21.71,Completed,,762,24,0,0,0.14,UK,26687,invalid_date
+T00026808,2026-02-20,C003423,Bank Transfer,Utilities,188.21,Unknown,,955,34,0,0,0.2,UK,26809,invalid_status
+T00026834,2026-02-30,C009443,Card Present,Fashion,129.39,Completed,,608,14,0,0,0.36,UK,26835,invalid_date
+T00026861,2026-02-20,C011736,Card Present,Dining,18.07,Completed,,363,-5,0,0,0.14,Ireland,26862,risk_out_of_range
+T00004070,2026-02-20,C004276,Bank Transfer,Healthcare,30.21,Completed,,2923,9,0,0,0.2,Germany,27093,duplicate_conflicting
+T00027379,bad-date,C000170,Mobile Wallet,Fashion,20.67,Completed,,240,12,0,0,0.11,UK,27380,invalid_date
+T00004302,2026-02-21,C011869,Card Present,Healthcare,92.41,Completed,,1008,29,0,0,0.28,UK,27393,duplicate_conflicting
+T00027459,2026-13-05,C004276,Card Online,Travel,154.11,Completed,,1155,29,0,0,0.41,Germany,27460,invalid_date
+T00011246,2026-02-21,C007048,Direct Debit,Healthcare,76.0,Completed,,2540,17,0,0,0.15,France,27629,duplicate_conflicting
+T00027672,2026-02-21,C002792,Card Present,Gambling,27.54,Completed,,-1,34,0,0,0.16,Ireland,27673,negative_time
+T00008765,2026-02-22,C011670,Card Online,Fashion,117.86,Completed,,1209,45,0,0,0.34,Germany,27777,duplicate_conflicting
+T00027829,2026-13-05,C009965,Direct Debit,Utilities,78.81,Completed,,3829,3,0,0,0.15,UK,27830,invalid_date
+T00027912,2026-02-22,C005346,Card Online,Electronics,228.06,Completed,,933,22,0,0,-0.56,Germany,27913,negative_fee
+T00027938,2026-02-22,C010204,Mobile Wallet,Dining,33.75,Completed,,1848,999,0,0,0.15,France,27939,risk_out_of_range
+T00027949,bad-date,C001292,Card Online,Fashion,55.46,Completed,,773,41,0,0,0.21,Ireland,27950,invalid_date
+T00028125,2026-02-22,C011729,Card Present,Groceries,31.26,Unknown,,997,30,0,0,0.16,UK,28126,invalid_status
+T00028405,2026-02-23,C001466,Card Present,Healthcare,50.82,Completed,,548,101,0,0,0.2,UK,28406,risk_out_of_range
+T00028467,2026-02-23,C007779,Direct Debit,Entertainment,12.99,Completed,,3092,12,0,0,-0.15,UK,28468,negative_fee
+T00028481,31/02/2026,C002684,Mobile Wallet,Electronics,536.22,Completed,,969,35,0,0,1.66,France,28482,invalid_date
+T00028506,2026-02-23,C002275,Card Present,Fashion,111.99,Completed,,464,39,0,0,-0.32,Ireland,28507,negative_fee
+T00028522,2026-02-23,C012178,Card Online,Travel,872.02,Unknown,,531,64,1,0,1.84,UK,28523,invalid_status
+T00028716,2026-02-23,C005041,Bank Transfer,Travel,663.34,Unknown,,2425,95,1,1,0.2,UK,28717,invalid_status
+T00028815,2026-02-24,C005042,Card Present,Groceries,19.28,Completed,,741,26,0,0,-0.14,UK,28816,negative_fee
+T00028923,2026-02-24,C010071,Card Present,Groceries,45.14,Completed,,275,6,0,2,0.19,UK,28924,invalid_fraud_flag
+T00029040,bad-date,C010957,Mobile Wallet,Fashion,79.42,Completed,,670,39,0,0,0.29,Germany,29041,invalid_date
+T00029066,2026-02-24,C009862,Card Present,Healthcare,41.07,Completed,,1013,150,0,0,0.18,UK,29067,risk_out_of_range
+T00029217,31/02/2026,C002643,Card Present,Healthcare,25.99,Completed,,500,29,0,0,0.15,Germany,29218,invalid_date
+T00029253,2026-02-24,C008313,Bank Transfer,Electronics,157.87,Completed,,3274,120,0,0,0.2,Ireland,29254,risk_out_of_range
+T00010074,2026-02-25,C007534,Direct Debit,Utilities,55.44,Completed,,1277,0,0,0,0.15,France,29266,duplicate_conflicting
+T00029296,2026-02-25,C007531,Card Online,Entertainment,37.46,Completed,,-1,17,0,0,0.17,Ireland,29297,negative_time
+T00029379,2026-02-25,C001198,Card Present,Fashion,88.26,Completed,,247,-5,0,0,0.28,UK,29380,risk_out_of_range
+T00029497,2026-02-25,C007213,Direct Debit,Utilities,51.48,Completed,,-1,16,0,0,0.15,UK,29498,negative_time
+T00029579,31/02/2026,C010220,Card Present,Groceries,51.3,Completed,,1330,20,0,0,0.2,Ireland,29580,invalid_date
+T00029580,2026-13-05,C006324,Card Present,Dining,18.28,Completed,,1015,16,0,0,0.14,Ireland,29581,invalid_date
+T00002928,2026-02-25,C009787,Card Online,Electronics,31.97,Completed,,908,24,0,0,0.16,Germany,29678,duplicate_conflicting
+T00029683,2026-02-25,C005443,Direct Debit,Utilities,72.55,Completed,,5597,3,0,0,-0.15,France,29684,negative_fee
+T00029805,2026-13-05,C007023,Direct Debit,Utilities,52.44,Declined,Card Expired,2203,12,0,0,0.0,UK,29806,invalid_date
+T00030013,2026-02-26,C010770,Direct Debit,Utilities,76.02,Completed,,1481,120,0,0,0.15,UK,30014,risk_out_of_range
+T00030051,2026-02-26,C005457,Mobile Wallet,Healthcare,62.37,Unknown,,1817,29,0,0,0.24,France,30052,invalid_status
+T00030125,2026-02-26,C004858,Direct Debit,Utilities,70.01,Completed,,-1,22,0,0,0.15,UK,30126,negative_time
+T00030260,2026-02-26,C005585,Card Online,Electronics,652.81,Completed,,532,-5,0,0,1.41,UK,30261,risk_out_of_range
+T00030440,2026-02-26,C009353,Direct Debit,Entertainment,31.73,Completed,,1139,150,0,0,0.15,UK,30441,risk_out_of_range
+T00030458,2026-02-26,C003003,Card Online,Travel,285.26,Completed,,-1,42,0,0,0.67,Germany,30459,negative_time
+T00030477,31/02/2026,C006412,Card Online,Travel,430.55,Completed,,737,36,0,0,0.96,UK,30478,invalid_date
+T00030536,2026-02-26,C007704,Card Present,Groceries,56.93,Completed,,466,9,0,0,-0.21,UK,30537,negative_fee
+T00030554,2026-02-26,C013206,Bank Transfer,Travel,351.97,Completed,,-1,41,0,0,0.2,Germany,30555,negative_time
+T00030672,2026-02-27,C008951,Direct Debit,Healthcare,82.72,Completed,,-1,10,0,0,0.15,Ireland,30673,negative_time
+T00031028,2026-02-27,C005473,Card Online,Electronics,51.52,Completed,,340,20,0,Y,0.2,UK,31029,invalid_fraud_flag
+T00031189,2026-02-27,C009028,Card Present,Groceries,82.12,Completed,,-1,28,0,0,0.26,France,31190,negative_time
+T00031207,2026-02-27,C012716,Direct Debit,Utilities,60.96,Completed,,10005,12,0,-1,0.15,Germany,31208,invalid_fraud_flag
+T00031217,2026-02-27,C011805,Direct Debit,Entertainment,16.25,Completed,,-1,10,0,0,0.15,UK,31218,negative_time
+T00031227,2026-02-27,C007314,Mobile Wallet,Dining,37.12,Unknown,,433,21,0,0,0.16,France,31228,invalid_status
+T00002584,2026-02-27,C011323,Card Present,Dining,40.34,Completed,,451,15,0,0,0.18,France,31246,duplicate_conflicting
+T00031247,2026-02-30,C006864,Card Online,Gambling,97.32,Declined,Insufficient Funds,440,21,0,0,0.0,UK,31248,invalid_date
+T00031318,2026-02-27,C002853,Direct Debit,Utilities,71.18,Completed,,-1,18,0,0,0.15,Ireland,31319,negative_time
+T00031522,2026-02-28,C000112,Bank Transfer,Crypto Exchange,2507.65,Completed,,-1,45,0,0,0.2,UK,31523,negative_time
+T00031654,2026-02-30,C007381,Bank Transfer,Utilities,160.76,Completed,,1861,28,0,0,0.2,UK,31655,invalid_date
+T00031656,N/A,C006409,Direct Debit,Entertainment,19.15,Completed,,2646,7,0,0,0.15,UK,31657,invalid_date
+T00031690,2026-02-28,C006263,Card Online,Travel,29.91,Completed,,-1,20,0,0,0.16,France,31691,negative_time
+T00031703,N/A,C011986,Bank Transfer,Electronics,882.65,Completed,,2167,29,0,0,0.2,France,31704,invalid_date
+T00008408,2026-02-28,C007662,Card Online,Groceries,31.4,Completed,,478,22,0,0,0.16,Germany,31713,duplicate_conflicting
+T00031741,N/A,C010975,Mobile Wallet,Fashion,18.12,Failed,Technical Error,312,28,0,0,0.0,UK,31742,invalid_date
+T00031775,bad-date,C002360,Card Online,Dining,39.14,Completed,,1829,28,0,0,0.18,Ireland,31776,invalid_date
+T00032064,bad-date,C013134,Mobile Wallet,Dining,29.38,Completed,,1251,12,0,0,0.14,France,32065,invalid_date
+T00032174,2026-03-01,C004311,Card Online,Electronics,54.83,Completed,,1405,37,0,Y,0.21,UK,32175,invalid_fraud_flag
+T00032246,2026-03-01,C004897,Card Online,Entertainment,14.89,Completed,,1536,-5,0,0,0.13,UK,32247,risk_out_of_range
+T00032264,2026-03-01,C001767,Bank Transfer,Crypto Exchange,1056.66,Failed,Timeout,9206,-5,0,0,0.0,UK,32265,risk_out_of_range
+T00032382,bad-date,C001003,Bank Transfer,Healthcare,181.43,Completed,,1859,29,0,0,0.2,France,32383,invalid_date
+T00032447,2026-03-01,C002259,Bank Transfer,Crypto Exchange,3191.34,Failed,Technical Error,-1,42,0,0,0.0,UK,32448,negative_time
+T00032491,2026-03-02,C013161,Card Online,Entertainment,28.3,Completed,,2093,150,0,0,0.16,UK,32492,risk_out_of_range
+T00032534,2026-03-02,C013409,Card Present,Groceries,71.57,Completed,,481,15,0,0,-0.24,Germany,32535,negative_fee
+T00032638,N/A,C003854,Card Present,Travel,233.24,Completed,,498,10,0,0,0.57,UK,32639,invalid_date
+T00032702,2026-03-02,C008338,Card Present,Groceries,49.05,Completed,,-1,40,0,0,0.2,Ireland,32703,negative_time
+T00032915,2026-03-02,C013925,Card Present,Dining,51.6,Completed,,888,101,0,0,0.2,Ireland,32916,risk_out_of_range
+T00032987,bad-date,C013562,Mobile Wallet,Gambling,48.81,Completed,,1499,37,0,0,0.2,Ireland,32988,invalid_date
+T00033040,bad-date,C011062,Card Present,Fashion,52.16,Completed,,384,20,0,0,0.2,Ireland,33041,invalid_date
+T00033045,2026-03-03,C010840,Card Present,Healthcare,88.98,Completed,,-1,7,0,0,0.28,UK,33046,negative_time
+T00033137,2026-13-05,C007967,Bank Transfer,Travel,2819.14,Completed,,2028,24,0,0,0.2,Germany,33138,invalid_date
+T00033303,N/A,C008635,Card Online,Groceries,50.82,Completed,,709,21,0,0,0.2,UK,33304,invalid_date
+T00010073,2026-03-03,C005348,Card Online,Electronics,415.48,Completed,,867,34,0,0,0.93,Germany,33325,duplicate_conflicting
+T00033327,2026-13-05,C003084,Card Present,Dining,15.3,Completed,,412,26,0,0,0.13,Germany,33328,invalid_date
+T00033339,2026-02-30,C001330,Bank Transfer,Crypto Exchange,1002.51,Completed,,1969,44,0,0,0.2,France,33340,invalid_date
+T00033481,2026-13-05,C011420,Card Online,Electronics,239.39,Completed,,1884,42,0,0,0.58,France,33482,invalid_date
+T00033499,2026-03-03,C008739,Card Online,Dining,28.02,Completed,,-1,27,0,0,0.16,France,33500,negative_time
+T00018924,2026-03-04,C011291,Card Present,Dining,37.14,Completed,,688,28,0,0,0.17,Germany,33731,duplicate_conflicting
+T00033789,2026-13-05,C008353,Card Online,Travel,609.7,Completed,,1266,36,0,0,1.32,Germany,33790,invalid_date
+T00033794,bad-date,C009291,Bank Transfer,Utilities,127.44,Completed,,3633,0,0,0,0.2,France,33795,invalid_date
+T00033813,2026-03-04,C009573,Card Online,Electronics,104.18,Completed,,944,999,0,0,0.31,Ireland,33814,risk_out_of_range
+T00033856,2026-03-04,C004089,Bank Transfer,Electronics,131.67,Completed,,1559,101,0,0,0.2,Germany,33857,risk_out_of_range
+T00019113,2026-03-04,C006510,Card Online,Electronics,628.33,Completed,,1868,34,0,0,1.36,UK,34004,duplicate_conflicting
+T00020076,2026-03-04,C010698,Card Present,Travel,129.28,Completed,,979,13,0,0,0.36,UK,34124,duplicate_conflicting
+T00034227,2026-13-05,C002780,Card Online,Healthcare,63.1,Reversed,Merchant Refund,599,34,0,0,0.23,Ireland,34228,invalid_date
+T00034248,2026-03-05,C007885,Card Present,Dining,30.1,Completed,,508,18,Y,0,0.16,Germany,34249,invalid_alert_flag
+T00034413,2026-13-05,C008199,Bank Transfer,Electronics,1567.5,Completed,,2347,43,0,0,0.2,Germany,34414,invalid_date
+T00023510,2026-03-05,C003966,Card Online,Entertainment,32.81,Completed,,1406,30,0,0,0.17,UK,34634,duplicate_conflicting
+T00034741,bad-date,C010592,Card Online,Gambling,7.99,Completed,,426,28,0,0,0.12,UK,34742,invalid_date
+T00035015,bad-date,C002933,Card Online,Fashion,136.47,Completed,,1184,40,0,0,0.37,Germany,35016,invalid_date
+T00035112,2026-03-06,C001989,Card Present,Dining,60.88,Completed,,725,120,0,0,0.22,France,35113,risk_out_of_range
+T00035133,2026-03-06,C002639,Bank Transfer,Healthcare,98.07,Completed,,-1,3,0,0,0.2,UK,35134,negative_time
+T00009461,2026-03-06,C000458,Card Present,Fashion,65.52,Completed,,679,18,0,0,0.23,UK,35175,duplicate_conflicting
+T00035332,2026-03-07,C009885,Card Present,Entertainment,46.51,Completed,,674,15,0,0,-0.19,France,35333,negative_fee
+T00035459,2026-03-07,C001963,Bank Transfer,Electronics,743.74,Failed,Insufficient Funds,-1,49,0,0,0.0,Ireland,35460,negative_time
+T00035485,2026-03-07,C004501,Card Present,Dining,29.4,Completed,,820,0,0,-1,0.16,France,35486,invalid_fraud_flag
+T00035511,2026-03-07,C008474,Card Present,Dining,23.5,Completed,,-1,2,0,0,0.15,Germany,35512,negative_time
+T00035581,bad-date,C000162,Mobile Wallet,Dining,26.78,Completed,,361,0,0,0,0.13,UK,35582,invalid_date
+T00035609,2026-03-07,C011834,Card Present,Fashion,52.42,Completed,,-1,17,0,0,0.2,France,35610,negative_time
+T00008583,2026-03-07,C008395,Mobile Wallet,Dining,13.27,Completed,,516,35,0,0,0.09,UK,35611,duplicate_conflicting
+T00035676,2026-03-07,C001282,Card Present,Groceries,17.13,Completed,,1127,14,0,0,-0.13,UK,35677,negative_fee
+T00035690,N/A,C002211,Card Online,Gambling,17.51,Completed,,2449,36,0,0,0.14,Ireland,35691,invalid_date
+T00002400,2026-03-08,C002995,Card Online,Groceries,32.12,Completed,,1378,19,0,0,0.16,France,35821,duplicate_conflicting
+T00014754,2026-03-08,C005245,Direct Debit,Utilities,32.68,Completed,,1512,18,0,0,0.15,UK,35828,duplicate_conflicting
+T00035837,31/02/2026,C006361,Card Present,Groceries,27.12,Completed,,288,26,0,0,0.15,France,35838,invalid_date
+T00036010,2026-03-08,C002777,Card Present,Healthcare,90.01,Completed,,741,-5,0,0,0.28,Germany,36011,risk_out_of_range
+T00036127,2026-03-08,C011786,Card Online,Fashion,56.32,Completed,,-1,33,0,0,0.21,UK,36128,negative_time
+T00036224,2026-03-08,C013590,Bank Transfer,Crypto Exchange,2464.65,Completed,,2301,34,0,2,0.2,UK,36225,invalid_fraud_flag
+T00036335,2026-03-09,C013127,Card Online,Electronics,306.33,Completed,,989,32,0,0,-0.71,UK,36336,negative_fee
+T00036386,31/02/2026,C000229,Card Online,Groceries,29.3,Completed,,1297,6,0,0,0.16,UK,36387,invalid_date
+T00036440,2026-03-09,C001379,Bank Transfer,Electronics,314.36,Completed,,1093,23,0,-1,0.2,Ireland,36441,invalid_fraud_flag
+T00036470,2026-03-09,C001274,Direct Debit,Utilities,201.43,Completed,,1363,101,0,0,0.15,Ireland,36471,risk_out_of_range
+T00036525,31/02/2026,C011148,Bank Transfer,Healthcare,100.74,Completed,,1431,27,0,0,0.2,Germany,36526,invalid_date
+T00036551,2026-03-09,C008776,Mobile Wallet,Gambling,88.42,Completed,,870,-5,0,0,0.32,UK,36552,risk_out_of_range
+T00036600,2026-03-09,C009008,Direct Debit,Utilities,43.44,Unknown,,1930,21,0,0,0.15,UK,36601,invalid_status
+T00036624,2026-03-09,C000407,Mobile Wallet,Electronics,125.7,Completed,,-1,27,0,0,0.43,Ireland,36625,negative_time
+T00036729,31/02/2026,C010185,Bank Transfer,Healthcare,40.16,Completed,,1820,31,0,0,0.2,Germany,36730,invalid_date
+T00019929,2026-03-09,C013385,Bank Transfer,Crypto Exchange,897.15,Completed,,2693,39,0,0,0.2,France,36781,duplicate_conflicting
+T00001507,2026-03-10,C000262,Card Online,Electronics,316.66,Completed,,768,36,0,0,0.73,Germany,36850,duplicate_conflicting
+T00036969,2026-13-05,C010944,Card Online,Travel,142.41,Completed,,1640,44,0,0,0.38,Germany,36970,invalid_date
+T00037136,2026-03-10,C003258,Bank Transfer,Travel,84.28,Completed,,-1,0,0,0,0.2,UK,37137,negative_time
+T00037149,2026-02-30,C009714,Card Online,Travel,286.68,Completed,,2163,44,0,0,0.67,UK,37150,invalid_date
+T00037177,2026-03-10,C007860,Mobile Wallet,Entertainment,10.14,Completed,,314,150,0,0,0.08,Germany,37178,risk_out_of_range
+T00022865,2026-03-10,C004944,Card Present,Electronics,143.76,Completed,,460,27,0,0,0.39,UK,37255,duplicate_conflicting
+T00037383,2026-03-10,C010004,Card Online,Fashion,30.77,Completed,,-1,27,0,0,0.16,UK,37384,negative_time
+T00037432,bad-date,C003131,Card Online,Fashion,66.06,Completed,,1011,47,0,0,0.23,Ireland,37433,invalid_date
+T00037503,2026-03-11,C011729,Direct Debit,Utilities,73.62,Completed,,2272,150,0,0,0.15,UK,37504,risk_out_of_range
+T00037504,2026-03-11,C008628,Card Present,Groceries,14.58,Completed,,573,150,0,0,0.13,Germany,37505,risk_out_of_range
+T00019737,2026-03-11,C001594,Bank Transfer,Fashion,205.95,Completed,,1987,42,0,0,0.2,UK,37732,duplicate_conflicting
+T00026486,2026-03-11,C011741,Card Online,Groceries,26.03,Completed,,860,22,0,0,0.15,Germany,37772,duplicate_conflicting
+T00037848,2026-03-11,C001331,Card Present,Healthcare,105.13,Completed,,-1,31,0,0,0.31,UK,37849,negative_time
+T00037858,2026-03-11,C001485,Card Present,Healthcare,125.93,Completed,,430,22,0,2,0.35,UK,37859,invalid_fraud_flag
+T00023121,2026-03-11,C005292,Card Present,Electronics,64.76,Completed,,745,32,0,0,0.23,Ireland,37935,duplicate_conflicting
+T00037983,31/02/2026,C000702,Card Online,Dining,30.79,Completed,,543,36,0,0,0.16,Germany,37984,invalid_date
+T00037987,bad-date,C000924,Mobile Wallet,Dining,33.5,Completed,,481,17,0,0,0.15,UK,37988,invalid_date
+T00015579,2026-03-11,C013861,Card Online,Fashion,27.55,Completed,,487,45,0,0,0.16,Germany,38008,duplicate_conflicting
+T00038154,bad-date,C008868,Bank Transfer,Crypto Exchange,2393.57,Completed,,4105,50,0,0,0.2,UK,38155,invalid_date
+T00038199,31/02/2026,C013321,Card Present,Travel,1063.27,Failed,Technical Error,1340,27,0,0,0.0,UK,38200,invalid_date
+T00038360,bad-date,C006630,Card Online,Groceries,31.88,Completed,,1708,11,0,0,0.16,France,38361,invalid_date
+T00038370,2026-03-12,C002164,Card Present,Healthcare,47.56,Completed,,-1,19,0,0,0.2,UK,38371,negative_time
+T00038402,2026-03-12,C011879,Bank Transfer,Crypto Exchange,130.19,Completed,,-1,79,1,0,0.2,Germany,38403,negative_time
+T00038611,2026-03-12,C004501,Card Online,Travel,27.09,Completed,,-1,39,0,0,0.15,France,38612,negative_time
+T00038649,2026-03-13,C001504,Card Online,Dining,26.64,Completed,,-1,8,0,0,0.15,Ireland,38650,negative_time
+T00011161,2026-03-13,C009150,Card Online,Electronics,641.24,Completed,,759,35,0,0,1.38,Germany,38792,duplicate_conflicting
+T00039003,2026-03-13,C006119,Card Present,Dining,36.4,Completed,,-1,13,0,0,0.17,UK,39004,negative_time
+T00039095,2026-03-13,C002840,Bank Transfer,Electronics,111.69,Completed,,2233,999,0,0,0.2,UK,39096,risk_out_of_range
+T00039199,2026-03-13,C005542,Card Online,Entertainment,21.2,Unknown,,719,26,0,0,0.14,France,39200,invalid_status
+T00039314,2026-02-30,C011449,Card Online,Entertainment,37.94,Completed,,1156,17,0,0,0.18,Germany,39315,invalid_date
+T00039398,bad-date,C006235,Card Present,Groceries,59.85,Completed,,1115,28,0,0,0.22,France,39399,invalid_date
+T00039650,2026-03-14,C012716,Card Present,Groceries,25.0,Completed,,-1,41,0,0,0.15,Germany,39651,negative_time
+T00039744,2026-03-14,C005182,Bank Transfer,Utilities,172.29,Completed,,-1,23,0,0,0.2,UK,39745,negative_time
+T00039804,2026-03-14,C004892,Card Online,Crypto Exchange,901.99,Completed,,567,52,0,0,-1.9,France,39805,negative_fee
+T00039942,31/02/2026,C002084,Bank Transfer,Electronics,654.11,Completed,,2644,45,0,0,0.2,UK,39943,invalid_date
+T00040066,2026-03-15,C010301,Card Present,Groceries,56.47,Unknown,,287,15,0,0,0.21,France,40067,invalid_status
+T00040120,2026-03-15,C004912,Card Present,Travel,286.27,Completed,,-1,19,0,0,0.67,UK,40121,negative_time
+T00040173,2026-03-15,C007845,Card Online,Travel,278.86,Unknown,,543,54,0,0,0.66,Ireland,40174,invalid_status
+T00026444,2026-03-15,C005501,Mobile Wallet,Dining,11.98,Completed,,284,16,0,0,0.09,UK,40278,duplicate_conflicting
+T00012482,2026-03-16,C003837,Mobile Wallet,Entertainment,18.92,Completed,,524,11,0,0,0.11,UK,40361,duplicate_conflicting
+T00040519,2026-13-05,C006639,Bank Transfer,Healthcare,155.65,Completed,,1191,0,0,0,0.2,France,40520,invalid_date
+T00040563,N/A,C005000,Card Online,Fashion,28.56,Declined,Insufficient Funds,611,49,0,0,0.0,UK,40564,invalid_date
+T00040568,2026-02-30,C010734,Card Online,Groceries,25.59,Completed,,1593,41,0,0,0.15,UK,40569,invalid_date
+T00040747,2026-03-16,C005180,Card Online,Gambling,222.7,Completed,,-1,36,0,0,0.55,France,40748,negative_time
+T00000512,2026-03-16,C012066,Card Present,Healthcare,120.42,Completed,,520,27,0,0,0.34,Germany,40766,duplicate_conflicting
+T00040798,2026-03-16,C005683,Direct Debit,Entertainment,21.37,Completed,,1966,999,0,0,0.15,France,40799,risk_out_of_range
+T00027259,2026-03-17,C010330,Card Online,Travel,55.51,Completed,,1762,22,0,0,0.21,France,41034,duplicate_conflicting
+T00041092,2026-03-17,C013475,Direct Debit,Utilities,52.35,Declined,Card Expired,-1,16,0,0,0.0,UK,41093,negative_time
+T00041159,2026-03-17,C007115,Bank Transfer,Travel,856.91,Completed,,1306,37,0,-1,0.2,UK,41160,invalid_fraud_flag
+T00041161,2026-03-17,C001131,Bank Transfer,Gambling,9.16,Unknown,,4972,30,0,0,0.2,UK,41162,invalid_status
+T00041215,2026-03-17,C007855,Direct Debit,Utilities,34.57,Completed,,3334,101,0,0,0.15,Germany,41216,risk_out_of_range
+T00041253,2026-02-30,C005593,Card Present,Dining,17.53,Completed,,222,21,0,0,0.14,UK,41254,invalid_date
+T00041276,2026-03-17,C008932,Card Online,Electronics,780.99,Declined,Insufficient Funds,752,19,0,0,-0.1,Germany,41277,negative_fee
+T00041323,2026-03-17,C013310,Bank Transfer,Crypto Exchange,1039.12,Completed,,-1,29,0,0,0.2,Germany,41324,negative_time
+T00041365,2026-03-17,C003456,Card Present,Dining,51.44,Completed,,954,-5,0,0,0.2,France,41366,risk_out_of_range
+T00023922,2026-03-17,C001957,Card Online,Electronics,405.88,Completed,,1299,50,0,0,0.91,UK,41436,duplicate_conflicting
+T00041626,2026-03-18,C004647,Bank Transfer,Healthcare,143.32,Completed,,4666,44,0,0,-0.2,France,41627,negative_fee
+T00041673,N/A,C011023,Bank Transfer,Utilities,177.49,Completed,,2298,17,0,0,0.2,France,41674,invalid_date
+T00041754,bad-date,C001509,Mobile Wallet,Fashion,25.55,Completed,,348,31,0,0,0.13,UK,41755,invalid_date
+T00041770,2026-03-18,C010161,Direct Debit,Healthcare,94.37,Declined,Card Expired,2393,-5,0,0,0.0,UK,41771,risk_out_of_range
+T00021304,2026-03-18,C012815,Card Present,Gambling,36.76,Completed,,644,16,0,0,0.17,Ireland,42022,duplicate_conflicting
+T00042090,2026-03-18,C004499,Card Online,Healthcare,86.46,Completed,,1552,101,0,0,0.27,UK,42091,risk_out_of_range
+T00042157,2026-03-19,C009559,Card Online,Entertainment,18.47,Unknown,,596,15,0,0,0.14,France,42158,invalid_status
+T00042187,2026-03-19,C011264,Bank Transfer,Utilities,130.11,Unknown,,1535,29,0,0,0.2,Ireland,42188,invalid_status
+T00042223,2026-03-19,C008384,Card Online,Electronics,192.59,Completed,,1110,35,0,0,-0.49,Germany,42224,negative_fee
+T00042315,N/A,C013367,Direct Debit,Entertainment,22.72,Completed,,2316,28,0,0,0.15,France,42316,invalid_date
+T00042391,2026-03-19,C004394,Bank Transfer,Healthcare,74.67,Completed,,-1,21,0,0,0.2,UK,42392,negative_time
+T00042509,N/A,C000701,Card Present,Groceries,40.61,Completed,,716,27,0,0,0.18,UK,42510,invalid_date
+T00042613,2026-03-19,C003053,Card Online,Entertainment,10.86,Declined,Insufficient Funds,680,120,0,0,0.0,Germany,42614,risk_out_of_range
+T00042621,2026-03-19,C011110,Direct Debit,Utilities,38.69,Completed,,1801,150,0,0,0.15,Ireland,42622,risk_out_of_range
+T00042666,bad-date,C010414,Bank Transfer,Fashion,46.65,Completed,,1099,31,0,0,0.2,UK,42667,invalid_date
+T00042841,bad-date,C007306,Direct Debit,Utilities,50.58,Completed,,2598,13,0,0,0.15,Ireland,42842,invalid_date
+T00042889,bad-date,C001510,Bank Transfer,Crypto Exchange,1051.75,Completed,,1188,50,0,0,0.2,UK,42890,invalid_date
+T00014696,2026-03-20,C004113,Bank Transfer,Travel,1879.04,Completed,,252,55,0,0,0.2,Ireland,43067,duplicate_conflicting
+T00043191,2026-03-20,C000072,Mobile Wallet,Groceries,31.87,Completed,,963,14,0,Y,0.15,France,43192,invalid_fraud_flag
+T00043430,2026-03-21,C011707,Direct Debit,Healthcare,170.46,Completed,,-1,3,0,0,0.15,Germany,43431,negative_time
+T00043656,2026-03-21,C005586,Direct Debit,Utilities,148.36,Completed,,-1,2,0,0,0.15,Germany,43657,negative_time
+T00043729,2026-03-21,C004732,Card Present,Dining,9.81,Unknown,,238,12,0,0,0.12,France,43730,invalid_status
+T00043755,2026-03-21,C001310,Bank Transfer,Utilities,318.71,Completed,,657,120,0,0,0.2,France,43756,risk_out_of_range
+T00043843,2026-03-22,C002944,Direct Debit,Healthcare,10.41,Completed,,2563,150,0,0,0.15,UK,43844,risk_out_of_range
+T00043899,2026-13-05,C010012,Card Online,Fashion,49.53,Completed,,1656,22,0,0,0.2,Germany,43900,invalid_date
+T00043927,2026-03-22,C009828,Card Present,Entertainment,22.87,Unknown,,2402,26,0,0,0.15,France,43928,invalid_status
+T00043983,2026-03-22,C001194,Bank Transfer,Travel,1039.74,Completed,,3391,-5,0,0,0.2,UK,43984,risk_out_of_range
+T00043997,2026-03-22,C005158,Direct Debit,Utilities,62.38,Failed,Timeout,9320,150,0,0,0.0,Germany,43998,risk_out_of_range
+T00044144,2026-13-05,C012761,Bank Transfer,Electronics,60.29,Reversed,Merchant Refund,2443,34,0,0,0.2,France,44145,invalid_date
+T00044157,2026-03-22,C001171,Direct Debit,Utilities,56.47,Completed,,-1,5,0,0,0.15,Germany,44158,negative_time
+T00044212,2026-03-22,C013043,Direct Debit,Entertainment,24.2,Unknown,,5850,29,0,0,0.15,France,44213,invalid_status
+T00044248,2026-03-22,C007645,Mobile Wallet,Dining,54.19,Completed,,-1,33,0,0,0.21,Germany,44249,negative_time
+T00044321,2026-03-23,C006123,Card Present,Electronics,165.52,Completed,,939,120,0,0,0.43,UK,44322,risk_out_of_range
+T00044368,31/02/2026,C013257,Card Online,Fashion,46.73,Completed,,1259,15,0,0,0.19,UK,44369,invalid_date
+T00044452,2026-03-23,C012229,Card Present,Travel,460.16,Completed,,-1,16,0,0,1.02,Ireland,44453,negative_time
+T00044664,2026-03-23,C000217,Card Online,Fashion,106.49,Completed,,-1,21,0,0,0.31,UK,44665,negative_time
+T00044831,31/02/2026,C013082,Card Online,Travel,394.15,Completed,,1056,25,0,0,0.89,France,44832,invalid_date
+T00045097,31/02/2026,C001699,Card Present,Groceries,14.68,Completed,,224,26,0,0,0.13,Ireland,45098,invalid_date
+T00045187,2026-03-24,C002676,Card Present,Dining,19.89,Completed,,437,25,0,0,-0.14,UK,45188,negative_fee
+T00045240,2026-03-24,C008739,Mobile Wallet,Groceries,86.83,Completed,,755,101,0,0,0.31,France,45241,risk_out_of_range
+T00045389,bad-date,C000332,Bank Transfer,Entertainment,43.21,Completed,,2369,26,0,0,0.2,Germany,45390,invalid_date
+T00045576,31/02/2026,C000189,Direct Debit,Utilities,87.76,Completed,,2122,22,0,0,0.15,Ireland,45577,invalid_date
+T00045695,2026-03-25,C006870,Card Present,Dining,65.05,Unknown,,544,34,0,0,0.23,UK,45696,invalid_status
+T00045704,2026-03-25,C003752,Mobile Wallet,Groceries,94.75,Completed,,-1,5,0,0,0.33,Germany,45705,negative_time
+T00046212,2026-03-25,C006368,Card Present,Groceries,39.15,Unknown,Merchant Refund,603,3,0,0,0.18,UK,46213,invalid_status
+T00046222,2026-03-25,C002166,Mobile Wallet,Groceries,23.29,Completed,,-1,19,0,0,0.12,UK,46223,negative_time
+T00046245,2026-03-26,C003071,Card Online,Fashion,48.97,Unknown,,720,24,0,0,0.2,UK,46246,invalid_status
+T00046251,2026-02-30,C003980,Bank Transfer,Healthcare,132.86,Completed,,1684,16,0,0,0.2,UK,46252,invalid_date
+T00046333,2026-03-26,C012137,Bank Transfer,Travel,2096.82,Completed,,2269,999,0,0,0.2,Ireland,46334,risk_out_of_range
+T00046406,2026-03-26,C000185,Mobile Wallet,Groceries,60.44,Completed,,-1,25,0,0,0.23,UK,46407,negative_time
+T00046440,2026-03-26,C005452,Card Present,Fashion,18.41,Completed,,-1,29,0,0,0.14,UK,46441,negative_time
+T00046453,2026-03-26,C003834,Bank Transfer,Travel,2116.21,Completed,,2129,33,0,-1,0.2,France,46454,invalid_fraud_flag
+T00046503,2026-03-26,C012173,Card Online,Fashion,106.31,Completed,,512,22,0,0,-0.31,UK,46504,negative_fee
+T00046668,2026-03-26,C013357,Card Online,Fashion,239.96,Completed,,856,150,0,0,0.58,Ireland,46669,risk_out_of_range
+T00045036,2026-03-26,C003312,Bank Transfer,Healthcare,165.45,Completed,,3095,37,0,0,0.2,UK,46725,duplicate_conflicting
+T00046745,2026-03-26,C011113,Mobile Wallet,Healthcare,144.62,Completed,,315,999,0,0,0.48,UK,46746,risk_out_of_range
+T00039704,2026-03-26,C004454,Card Online,Electronics,181.54,Completed,,1010,31,0,0,0.46,Ireland,46794,duplicate_conflicting
+T00046874,2026-03-26,C009697,Direct Debit,Entertainment,13.49,Failed,Insufficient Funds,-1,14,0,0,0.0,France,46875,negative_time
+T00046908,2026-03-26,C010380,Card Online,Entertainment,33.89,Completed,,1349,49,0,0,-0.17,UK,46909,negative_fee
+T00046934,2026-03-26,C008471,Direct Debit,Utilities,86.9,Completed,,-1,15,0,0,0.15,Germany,46935,negative_time
+T00047021,2026-03-27,C011280,Direct Debit,Entertainment,55.02,Completed,,-1,11,0,0,0.15,Ireland,47022,negative_time
+T00047070,2026-03-27,C011074,Card Online,Fashion,17.89,Failed,Technical Error,-1,38,0,0,0.0,UK,47071,negative_time
+T00047396,2026-13-05,C007416,Card Online,Fashion,142.17,Completed,,2732,50,0,0,0.38,Germany,47397,invalid_date
+T00047397,2026-03-27,C000643,Bank Transfer,Crypto Exchange,282.45,Completed,,4417,58,0,0,-0.2,UK,47398,negative_fee
+T00047440,N/A,C005576,Card Present,Dining,109.27,Completed,,239,32,0,0,0.32,France,47441,invalid_date
+T00047520,2026-02-30,C004380,Bank Transfer,Groceries,87.64,Completed,,1837,28,0,0,0.2,Germany,47521,invalid_date
+T00047575,2026-03-27,C013824,Direct Debit,Healthcare,18.99,Declined,Insufficient Funds,6860,12,0,0,-0.1,France,47576,negative_fee
+T00047600,2026-03-27,C002874,Bank Transfer,Dining,32.49,Completed,,1241,30,0,0,-0.2,Ireland,47601,negative_fee
+T00047616,N/A,C002947,Card Present,Healthcare,28.92,Completed,,1229,2,0,0,0.16,Ireland,47617,invalid_date
+T00048029,2026-02-30,C013605,Card Present,Healthcare,36.23,Completed,,481,0,0,0,0.17,Germany,48030,invalid_date
+T00048232,2026-03-28,C002579,Card Present,Groceries,75.48,Unknown,,1095,9,0,0,0.25,UK,48233,invalid_status
+T00048376,bad-date,C013344,Card Online,Electronics,346.43,Completed,,548,46,0,0,0.79,UK,48377,invalid_date
+T00000924,2026-03-29,C004411,Card Present,Dining,24.25,Completed,,915,0,0,0,0.15,Germany,48398,duplicate_conflicting
+T00048424,bad-date,C002150,Direct Debit,Utilities,118.42,Completed,,1037,14,0,0,0.15,UK,48425,invalid_date
+T00023888,2026-03-29,C007454,Card Present,Healthcare,26.56,Completed,,214,4,0,0,0.15,UK,48436,duplicate_conflicting
+T00048552,2026-03-29,C013270,Mobile Wallet,Healthcare,91.96,Completed,,1807,101,0,0,0.33,UK,48553,risk_out_of_range
+T00048577,2026-03-29,C001948,Direct Debit,Utilities,71.28,Completed,,2036,31,0,0,-0.15,UK,48578,negative_fee
+T00048654,2026-03-29,C011589,Card Present,Fashion,15.22,Completed,,-1,30,0,0,0.13,Ireland,48655,negative_time
+T00048669,2026-03-29,C006842,Direct Debit,Entertainment,27.2,Completed,,1226,120,0,0,0.15,UK,48670,risk_out_of_range
+T00048698,2026-03-29,C010882,Card Online,Fashion,102.21,Completed,,1576,27,-1,0,0.3,UK,48699,invalid_alert_flag
+T00048707,2026-03-29,C009419,Bank Transfer,Crypto Exchange,298.57,Completed,,2673,999,1,0,0.2,France,48708,risk_out_of_range
+T00048711,2026-03-29,C010338,Card Present,Healthcare,16.98,Completed,,-1,39,0,0,0.13,UK,48712,negative_time
+T00048729,2026-03-29,C013511,Mobile Wallet,Entertainment,11.75,Completed,,401,32,0,0,-0.09,UK,48730,negative_fee
+T00048835,2026-03-29,C012816,Card Online,Electronics,3156.83,Completed,,1396,49,0,-1,6.41,UK,48836,invalid_fraud_flag
+T00049235,2026-03-30,C000959,Card Online,Electronics,508.07,Completed,,1047,48,-1,0,1.12,UK,49236,invalid_alert_flag
+T00049277,2026-03-30,C012770,Bank Transfer,Crypto Exchange,843.84,Completed,,-1,55,0,0,0.2,Germany,49278,negative_time
+T00049336,2026-03-30,C005772,Card Online,Fashion,83.02,Completed,,1204,32,0,0,-0.27,UK,49337,negative_fee
+T00049585,2026-03-31,C011936,Mobile Wallet,Electronics,234.04,Unknown,,316,42,0,0,0.75,UK,49586,invalid_status
+T00049589,2026-03-31,C012100,Card Online,Travel,2790.42,Completed,,-1,24,0,0,5.68,UK,49590,negative_time
+T00049673,2026-03-31,C007006,Mobile Wallet,Electronics,296.37,Unknown,,1157,41,0,0,0.94,UK,49674,invalid_status
+T00049702,2026-03-31,C012054,Bank Transfer,Crypto Exchange,70.37,Unknown,,4340,51,0,0,0.2,UK,49703,invalid_status
+T00007613,2026-03-31,C006564,Bank Transfer,Crypto Exchange,422.01,Completed,,3189,32,0,0,0.2,Ireland,49897,duplicate_conflicting

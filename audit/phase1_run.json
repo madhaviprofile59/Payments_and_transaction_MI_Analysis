@@ -1,0 +1,36 @@
+{
+  "run_id": "2b000f51-6bb8-4dbc-a4fc-77e8b52a0a95",
+  "source_sha256": "2a491a2bb1bf24a846d15dcabb7bc9a98668d90c377e0e70a02fb74571babd21",
+  "counts": {
+    "accepted": 49180,
+    "rejected": 560,
+    "review": 260
+  },
+  "verified_twice": true,
+  "csv_sha256": {
+    "audit/column_profile.csv": "68c013ed64f0e0f0dff71cf91f55b6e22f570b34827efbf99153f0111cda1815",
+    "audit/conversion_failures.csv": "5d7da9267c55d3c5c5b2f65a75e5075a7ee2ca771013c9582825135d7a3348a6",
+    "audit/exception_counts_by_reason.csv": "ea7eb995a9f1c39e2a8675c0812f555241536021723862b4712533447f9363f1",
+    "audit/exclusions_by_channel_month.csv": "aefa0856aa2717261df506f7a519c269b976a7b81b57e124133edb97f6bedbd3",
+    "audit/quality_summary.csv": "55c0e6609d84ecd85dbcfaac8ee2ce276073cecd812fbdc5d457063399110d6f",
+    "mappings/category_mapping.csv": "2b42b3582517f796991a5ee50afda4a4fc7d6a0f06e89a8fab40bc029c094b8d",
+    "processed/accepted_payments.csv": "29b0d3d3881d65ad2c25da1a498f8817bd281471110e3f15c205c4e61a83b662",
+    "processed/staged_payments.csv": "99c40c04995f46c79caada0d576d820f0166d4b5131ebe28edeb0f9540dddd6d",
+    "rejected/rejected_payments.csv": "43bc93963911db0e6869bbcd19b2597b6310235c0f8d655d3ac6d813dee6813e",
+    "reports/mi_summary/failure_decline_reasons.csv": "1360aef88b9f84d8660a6fe0a95e49fc742d1992ea3a0c4555c619c5fd69aecf",
+    "reports/mi_summary/mi_by_channel.csv": "66bb31e40b909b660370971802851d149d0e3e92ff5d107a5238039b9d519612",
+    "reports/mi_summary/mi_by_country.csv": "1c40d4b2e0399da29ad5b1c4d9eaaa49046856560c37e8385e2ebc95ab04c37a",
+    "reports/mi_summary/mi_by_day.csv": "8fe862d66f7db829340464c442682d2fc9472aab069af4401cb197ff3c181520",
+    "reports/mi_summary/mi_by_merchant_category.csv": "98e518789e19a30eb868f2275d8e69bbbe0c2c4e0fe3126928f3b9a3bcedb911",
+    "reports/mi_summary/mi_by_month.csv": "dd682192083010d95a8e99331e152b339caccc9bb494d476f5edb89d11b4037e",
+    "reports/mi_summary/mi_overall_summary.csv": "c89fa7d1d00de186385b1de89d2c6d26ccaac953506f88c2c14dbc2705c470a5",
+    "reports/statistical_analysis/bootstrap_comparisons.csv": "626d3f9fab965f4a021ae5cf468744dcffbc2a8848a8e31f5ee1df913a98c3a3",
+    "reports/statistical_analysis/daily_control_limits.csv": "0431f5215ce505c8590b74974ad0a7296ee6e3489d763feea915fed0994f8290",
+    "reports/statistical_analysis/incident_analysis.csv": "2cdebf37dbd4ad5cef05070535d6982d55395f54b31b936864dd21eb1db04127",
+    "reports/statistical_analysis/monitoring_effectiveness.csv": "5b90b9467e9c2a0733c2d4ecc11d1f195bd2a52238d5a0c58ffd0313162b7ee3",
+    "reports/statistical_analysis/statistical_tests.csv": "56877246bcfa9d8ab495de6b50e2a3734d08456b41597a0ed8189227a83f3a6d",
+    "reports/statistical_analysis/threshold_exceptions.csv": "2c6e5600a7db6dbe0c0cb9166a0f9eefcdd9fda2839db93750cb71df28415e18",
+    "reports/statistical_analysis/threshold_sweep.csv": "17c2f28e91365fddab2969ffbd67ec3381adca144441505e51969670f0fcab1b",
+    "review/review_payments.csv": "b8aa62e9edfea7466b11cc9e9320b9b8a8608f290c00228cc78e32abf222116e"
+  }
+}

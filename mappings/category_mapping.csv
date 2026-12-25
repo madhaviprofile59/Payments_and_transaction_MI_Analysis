@@ -1,0 +1,69 @@
+field,original,standardised
+payment_channel,Direct Debit,Direct Debit
+payment_channel,Mobile Wallet,Mobile Wallet
+payment_channel,Card Online,Card Online
+payment_channel,Card Present,Card Present
+payment_channel,Bank Transfer,Bank Transfer
+payment_channel, card present ,Card Present
+payment_channel,card online,Card Online
+payment_channel,Direct Debit ,Direct Debit
+payment_channel,CARD PRESENT,Card Present
+payment_channel,card present,Card Present
+payment_channel,CARD ONLINE,Card Online
+payment_channel,Mobile Wallet ,Mobile Wallet
+payment_channel,DIRECT DEBIT,Direct Debit
+payment_channel,Card Present ,Card Present
+payment_channel, card online ,Card Online
+payment_channel,BANK TRANSFER,Bank Transfer
+payment_channel,Card Online ,Card Online
+payment_channel,Bank Transfer ,Bank Transfer
+payment_channel,MOBILE WALLET,Mobile Wallet
+payment_channel, Card Present,Card Present
+payment_channel, mobile wallet ,Mobile Wallet
+payment_channel, bank transfer ,Bank Transfer
+payment_channel, direct debit ,Direct Debit
+payment_channel,mobile wallet,Mobile Wallet
+payment_channel,bank transfer,Bank Transfer
+payment_channel, Card Online,Card Online
+payment_channel,direct debit,Direct Debit
+payment_channel, Direct Debit,Direct Debit
+payment_channel, Mobile Wallet,Mobile Wallet
+payment_channel, Bank Transfer,Bank Transfer
+transaction_status,Completed,Completed
+transaction_status,Declined,Declined
+transaction_status,Failed,Failed
+transaction_status,Pending,Pending
+transaction_status,Reversed,Reversed
+transaction_status,Unknown,Unknown
+transaction_status,completed,Completed
+transaction_status, Completed ,Completed
+transaction_status,declined,Declined
+transaction_status, Reversed ,Reversed
+transaction_status, Declined ,Declined
+transaction_status,failed,Failed
+transaction_status, Failed ,Failed
+transaction_status,pending,Pending
+merchant_category,Entertainment,Entertainment
+merchant_category,Fashion,Fashion
+merchant_category,Dining,Dining
+merchant_category,Travel,Travel
+merchant_category,Groceries,Groceries
+merchant_category,Crypto Exchange,Crypto Exchange
+merchant_category,Healthcare,Healthcare
+merchant_category,Gambling,Gambling
+merchant_category,Electronics,Electronics
+merchant_category,Utilities,Utilities
+failure_reason,,
+failure_reason,Insufficient Funds,Insufficient Funds
+failure_reason,Timeout,Timeout
+failure_reason,Issuer Decline,Issuer Decline
+failure_reason,Technical Error,Technical Error
+failure_reason,Customer Dispute,Customer Dispute
+failure_reason,Merchant Refund,Merchant Refund
+failure_reason,Limit Exceeded,Limit Exceeded
+failure_reason,Card Expired,Card Expired
+failure_reason,Suspected Fraud,Suspected Fraud
+customer_country,France,France
+customer_country,Germany,Germany
+customer_country,UK,UK
+customer_country,Ireland,Ireland

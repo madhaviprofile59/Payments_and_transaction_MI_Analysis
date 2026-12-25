@@ -1,0 +1,12 @@
+outcome,reason_code,rows
+rejected,duplicate_conflicting,80
+rejected,invalid_alert_flag,9
+rejected,invalid_date,150
+rejected,invalid_fraud_flag,21
+rejected,invalid_status,40
+rejected,negative_fee,40
+rejected,negative_time,120
+rejected,risk_out_of_range,100
+review,high_value,30
+review,negative_amount,140
+review,status_contradiction,90

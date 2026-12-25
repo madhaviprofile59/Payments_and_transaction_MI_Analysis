@@ -1,0 +1,2 @@
+alerts,confirmed_fraud,detected,missed_fraud,false_alerts,precision,detection_rate,precision_lower_95,precision_upper_95,detection_rate_lower_95,detection_rate_upper_95
+664,319,221,98,443,0.3328313253012048,0.6927899686520376,0.29804104332341635,0.36954473310918473,0.6401200947445885,0.7408718647432232

@@ -1,0 +1,15 @@
+field,input_type,blank_count,distinct_nonblank,trimmed_count,invalid_count
+transaction_id,object,0,49920,0,
+transaction_date,object,0,95,0,150.0
+customer_id,object,90,13039,0,
+payment_channel,object,0,15,222,
+merchant_category,object,0,10,0,
+transaction_amount_gbp,object,0,23723,0,0.0
+transaction_status,object,0,10,92,
+failure_reason,object,46017,9,0,
+processing_time_ms,object,0,5146,0,0.0
+risk_score,object,0,106,0,0.0
+alert_flag,object,0,5,0,9.0
+confirmed_fraud,object,0,5,0,21.0
+fee_gbp,object,0,507,0,0.0
+customer_country,object,0,4,0,

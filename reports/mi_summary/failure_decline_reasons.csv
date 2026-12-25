@@ -1,0 +1,11 @@
+transaction_status,failure_reason,transaction_count,affected_value_gbp,count_rank,value_rank
+Declined,Insufficient Funds,658,104945.05,1,4
+Declined,Issuer Decline,462,117191.24,2,2
+Declined,Limit Exceeded,390,116837.57,3,3
+Declined,Card Expired,263,43089.83,4,5
+Declined,Suspected Fraud,155,145608.49,5,1
+Declined,Unknown,36,8284.67,6,6
+Failed,Technical Error,704,191808.55,1,1
+Failed,Timeout,394,91062.68,2,2
+Failed,Insufficient Funds,241,57391.06,3,3
+Failed,Unknown,74,9772.49,4,4

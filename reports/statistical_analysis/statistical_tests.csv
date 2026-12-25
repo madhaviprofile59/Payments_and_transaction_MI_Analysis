@@ -1,0 +1,5 @@
+measure,test,n,statistic,degrees_of_freedom,p_value,cramers_v,min_expected_count,p_report
+Failed,Pearson chi-square,48947,112.45271792345159,4,2.1817183284753553e-23,0.0479316013858644,170.40756328273437,<0.001
+Declined,Pearson chi-square,48947,144.5740607626203,4,2.959161830557416e-30,0.054347822762482526,236.85807097472778,<0.001
+processing_time_ms,Kruskal-Wallis,49180,21271.4988648294,4,,,,<0.001
+transaction_amount_gbp,Kruskal-Wallis,49180,10190.490178017826,4,,,,<0.001

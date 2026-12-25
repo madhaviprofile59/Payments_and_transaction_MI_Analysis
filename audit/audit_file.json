@@ -1,0 +1,24 @@
+{
+  "run_id": "2b000f51-6bb8-4dbc-a4fc-77e8b52a0a95",
+  "source_file": "Payments_Transaction_Monitoring.csv",
+  "status": "completed",
+  "start_time": "2026-12-24T00:28:14.663732+00:00",
+  "end_time": "2026-12-24T00:28:16.642492+00:00",
+  "row_count": 50000,
+  "column_count": 14,
+  "missing_transaction_ids": 0,
+  "duplicate_transaction_id_extra_rows": 80,
+  "missing_or_invalid_date_count": 150,
+  "date_min": "2026-01-01",
+  "date_max": "2026-03-31",
+  "invalid_fields": {
+    "transaction_date": 150,
+    "transaction_amount_gbp": 0,
+    "processing_time_ms": 0,
+    "risk_score": 0,
+    "fee_gbp": 0,
+    "alert_flag": 9,
+    "confirmed_fraud": 21
+  },
+  "affected_rows": 180
+}

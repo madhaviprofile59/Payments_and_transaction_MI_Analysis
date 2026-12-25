@@ -1,0 +1,2 @@
+day,transactions,failed,failure_rate,p95_processing_time_ms,failed_value_gbp,failure_rate_limit,failure_rate_breach,p95_processing_time_ms_limit,p95_processing_time_ms_breach,incident
+2026-02-17,543,113,0.20925925925925926,10552.499999999996,37801.96,0.08974844885610664,True,5923.459206371746,True,True
