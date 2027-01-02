@@ -1,0 +1,69 @@
+﻿Tableau field,Calculation
+Include,"([Parameters].[Pick Channel]=""All"" OR [Channel]=[Parameters].[Pick Channel]) AND ([Parameters].[Pick Merchant]=""All"" OR [Merchant]=[Parameters].[Pick Merchant]) AND ([Parameters].[Pick Country]=""All"" OR [Country]=[Parameters].[Pick Country]) AND ([Parameters].[Pick Status]=""All"" OR [Status]=[Parameters].[Pick Status]) AND ([Parameters].[Pick Band]=""All"" OR [Band]=[Parameters].[Pick Band]) AND ([Parameters].[Pick Period]=""All"" OR [Period]=[Parameters].[Pick Period]) AND ([Parameters].[Pick Day]=""All"" OR [Day]=[Parameters].[Pick Day])"
+Transactions,COUNT([Payment ID])
+Decided,"SUM(INT([Status]<>""Pending""))"
+Completed,"SUM(INT([Status]=""Completed""))"
+Success,IF ([Decided])>0 THEN ([Completed])/([Decided]) END
+Declined,"SUM(INT([Status]=""Declined""))"
+Decline,IF ([Decided])>0 THEN ([Declined])/([Decided]) END
+Failed,"SUM(INT([Status]=""Failed""))"
+Failure,IF ([Decided])>0 THEN ([Failed])/([Decided]) END
+Reversed,"SUM(INT([Status]=""Reversed""))"
+Reversal,IF ([Decided])>0 THEN ([Reversed])/([Decided]) END
+Value,SUM([Amount])
+Completed value,"SUM(IF [Status]=""Completed"" THEN [Amount] ELSE 0 END)"
+Fee income,SUM([Fee])
+Fee yield bps,IF (SUM(IF [Fee]>0 THEN [Amount] ELSE 0 END))>0 THEN ([Fee income]*10000)/(SUM(IF [Fee]>0 THEN [Amount] ELSE 0 END)) END
+SLA,IF ([Transactions])>0 THEN (SUM(INT([Duration]<=2000)))/([Transactions]) END
+P95 ms,"PERCENTILE([Duration],0.95)"
+Alerts,SUM([Alert])
+Alert rate,IF ([Transactions])>0 THEN ([Alerts])/([Transactions]) END
+Confirmed fraud,SUM([Fraud])
+Detected,SUM([Alert]*[Fraud])
+Precision,IF ([Alerts])>0 THEN ([Detected])/([Alerts]) END
+Detection,IF ([Confirmed fraud])>0 THEN ([Detected])/([Confirmed fraud]) END
+Missed,[Confirmed fraud]-[Detected]
+Loss,"SUM(IF [Fraud]=1 AND [Status]=""Completed"" THEN [Amount] ELSE 0 END)"
+Prevented,"SUM(IF [Fraud]=1 AND ([Status]=""Failed"" OR [Status]=""Declined"") THEN [Amount] ELSE 0 END)"
+Recovered,"SUM(IF [Fraud]=1 AND [Status]=""Reversed"" THEN [Amount] ELSE 0 END)"
+Sim alerts,SUM(INT([Score]>=[Parameters].[Pick Threshold]))
+Sim hits,SUM(IF [Score]>=[Parameters].[Pick Threshold] THEN [Fraud] ELSE 0 END)
+Sim precision,IF ([Sim alerts])>0 THEN ([Sim hits])/([Sim alerts]) END
+Sim detection,IF ([Confirmed fraud])>0 THEN ([Sim hits])/([Confirmed fraud]) END
+Daily limit,MIN([Failure limit])
+Unknown customers,IF ([Transactions])>0 THEN (SUM([missing_customer_flag]))/([Transactions]) END
+Unknown reasons,IF ([Failed]+[Declined])>0 THEN (SUM([missing_reason_flag]))/([Failed]+[Declined]) END
+Cases,"SUM(INT([Status]=""Failed"" OR [Status]=""Declined""))"
+SLA misses,SUM(INT([Duration]>2000))
+Fraud share,IF ([Transactions])>0 THEN ([Confirmed fraud])/([Transactions]) END
+Daily gap,[Failure]-[Daily limit]
+Incident count,COUNTD(IF [Incident]=1 THEN [Date] END)
+Problems,"[Include] AND ([Status]=""Failed"" OR [Status]=""Declined"")"
+Segment,"([Parameters].[Pick Channel]=""All"" OR [Channel]=[Parameters].[Pick Channel]) AND ([Parameters].[Pick Merchant]=""All"" OR [Merchant]=[Parameters].[Pick Merchant]) AND ([Parameters].[Pick Country]=""All"" OR [Country]=[Parameters].[Pick Country]) AND ([Parameters].[Pick Status]=""All"" OR [Status]=[Parameters].[Pick Status]) AND ([Parameters].[Pick Band]=""All"" OR [Band]=[Parameters].[Pick Band]) AND ([Parameters].[Pick Day]=""All"" OR [Day]=[Parameters].[Pick Day])"
+Risk,STR([Score])
+Time ms,STR([Duration])
+Record,"STR([Date])+""   |   ""+[Payment ID]+""   |   ""+[Channel]+""   |   ""+[Merchant]+""   |   ""+[Country]+""   |   ""+[Status]+""   |   ""+[Reason]+""   |   £""+STR([Amount])+""   |   ""+STR([Duration])+"" ms   |   risk ""+STR([Score])"
+Selected month,"IF [Parameters].[Pick Period]=""All"" THEN ""2026-03"" ELSE [Parameters].[Pick Period] END"
+Previous month,"CASE [Selected month] WHEN ""2026-02"" THEN ""2026-01"" WHEN ""2026-03"" THEN ""2026-02"" ELSE ""Unavailable"" END"
+Transactions current,SUM(IF [Period]=[Selected month] THEN 1 ELSE 0 END)
+Value current,SUM(IF [Period]=[Selected month] THEN [Amount] ELSE 0 END)
+Fee income current,SUM(IF [Period]=[Selected month] THEN [Fee] ELSE 0 END)
+Success current,"IF (SUM(IF [Period]=[Selected month] THEN INT([Status]<>""Pending"") ELSE 0 END))>0 THEN (SUM(IF [Period]=[Selected month] THEN INT([Status]=""Completed"") ELSE 0 END))/(SUM(IF [Period]=[Selected month] THEN INT([Status]<>""Pending"") ELSE 0 END)) END"
+SLA current,IF (SUM(IF [Period]=[Selected month] THEN 1 ELSE 0 END))>0 THEN (SUM(IF [Period]=[Selected month] THEN INT([Duration]<=2000) ELSE 0 END))/(SUM(IF [Period]=[Selected month] THEN 1 ELSE 0 END)) END
+Precision current,IF (SUM(IF [Period]=[Selected month] THEN [Alert] ELSE 0 END))>0 THEN (SUM(IF [Period]=[Selected month] THEN [Alert]*[Fraud] ELSE 0 END))/(SUM(IF [Period]=[Selected month] THEN [Alert] ELSE 0 END)) END
+Transactions previous,SUM(IF [Period]=[Previous month] THEN 1 ELSE 0 END)
+Value previous,SUM(IF [Period]=[Previous month] THEN [Amount] ELSE 0 END)
+Fee income previous,SUM(IF [Period]=[Previous month] THEN [Fee] ELSE 0 END)
+Success previous,"IF (SUM(IF [Period]=[Previous month] THEN INT([Status]<>""Pending"") ELSE 0 END))>0 THEN (SUM(IF [Period]=[Previous month] THEN INT([Status]=""Completed"") ELSE 0 END))/(SUM(IF [Period]=[Previous month] THEN INT([Status]<>""Pending"") ELSE 0 END)) END"
+SLA previous,IF (SUM(IF [Period]=[Previous month] THEN 1 ELSE 0 END))>0 THEN (SUM(IF [Period]=[Previous month] THEN INT([Duration]<=2000) ELSE 0 END))/(SUM(IF [Period]=[Previous month] THEN 1 ELSE 0 END)) END
+Precision previous,IF (SUM(IF [Period]=[Previous month] THEN [Alert] ELSE 0 END))>0 THEN (SUM(IF [Period]=[Previous month] THEN [Alert]*[Fraud] ELSE 0 END))/(SUM(IF [Period]=[Previous month] THEN [Alert] ELSE 0 END)) END
+Transactions MoM,IF ([Transactions previous])>0 THEN (([Transactions current]-[Transactions previous]))/([Transactions previous]) END
+Value MoM,IF ([Value previous])>0 THEN (([Value current]-[Value previous]))/([Value previous]) END
+Fee income MoM,IF ([Fee income previous])>0 THEN (([Fee income current]-[Fee income previous]))/([Fee income previous]) END
+Success MoM,([Success current]-[Success previous])*100
+SLA MoM,([SLA current]-[SLA previous])*100
+Precision MoM,([Precision current]-[Precision previous])*100
+Success target,"IF ISNULL([Success]) THEN ""No base"" ELSEIF [Success]>=0.92 THEN ""Met"" ELSE ""Below"" END"
+SLA target,"IF ISNULL([SLA]) THEN ""No base"" ELSEIF [SLA]>=0.9 THEN ""Met"" ELSE ""Below"" END"
+Precision target,"IF ISNULL([Precision]) THEN ""No base"" ELSEIF [Precision]>=0.35 THEN ""Met"" ELSE ""Below"" END"
+Matrix label,"STR(INT([Confirmed fraud]))+"" / ""+STR(INT([Transactions]))"

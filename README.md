@@ -1,43 +1,57 @@
-# Payments and transaction MI
+# Payments & Transaction Monitoring | Performance, Fraud & Service Levels
 
-Phase 1 turns the synthetic January–March 2026 payment export into an accepted dataset, traceable exceptions and operational and fraud reports. The source contains 50,000 records and 14 fields.
+## Project Overview
 
-## Reproduce the reports
+This project analyses **50,000 synthetic payment records** from January to March 2026. It brings together payment performance and fraud monitoring so operations and risk teams can see where payments fail, how quickly they are processed and how effectively alerts identify fraud.
 
-Run these commands from the repository root in Windows PowerShell with Python 3.13. The tested interpreter was Anaconda Python 3.13.5. If using Anaconda, start in its activated prompt.
+[View the Tableau workbook](tableau/Payments.twbx) · [Explore the overall results](reports/mi_summary/mi_overall_summary.csv)
 
-```powershell
-python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe run_phase1.py --verify
-```
+---
 
-The runner executes Python cells in notebook order with separate namespaces and temporary working directories. It validates the expected input size, source integrity, reporting population and totals. With `--verify` it repeats the run and compares every generated CSV byte for byte before publishing. Omit that option for a single run. Run IDs and timestamps naturally vary.
+## Business Objectives
 
-For interactive review, launch `.\.venv\Scripts\python.exe -m jupyterlab` and run notebooks 01 to 05 in order, restarting the kernel for each. Manual execution updates individual outputs. Rerun the command above to refresh the verification manifest.
+- How do payment volumes, values and success rates change from month to month?
+- Which channels miss the two-second processing target, and when did unusual delays occur?
+- How many confirmed fraud cases do alerts catch? What would happen if the risk threshold changed?
 
-| Notebook | Responsibility |
+---
+
+## Dataset Overview
+
+| Classification | Records | Treatment |
+|---|---:|---|
+| Accepted | 49,180 | Included in performance and fraud reporting |
+| Rejected | 560 | Failed validation, including invalid dates and duplicate IDs |
+| Review | 260 | Held for investigation, including high-value payments and conflicting statuses |
+| **Total** | **50,000** | **All source records accounted for** |
+
+The accepted payments totalled **£10.40 million**. Of the 48,947 payments with a final decision, **91.92%** completed successfully. The remaining 233 pending payments counted towards total volume and value but were excluded from outcome rates.
+
+---
+
+## Tools and Approach
+
+| Tool | Role in the project |
 |---|---|
-| [01 Ingestion](python/01_ingestion_and_profiling_payments.ipynb) | Preserve source text, profile fields and log conversion issues |
-| [02 Filtering](python/02_heuristic_exception_filtering_payments.ipynb) | Assign one outcome per row, standardise labels and record reasons |
-| [03 Overall KPIs](python/03_payment_metrics_and_kpis.ipynb) | Calculate the overall baseline |
-| [04 Payments MI](python/04_payments_mi_analysis.ipynb) | Reconcile five breakdowns and rank unsuccessful payment reasons |
-| [05 Monitoring](python/05_monitoring_and_statistical_analysis.ipynb) | Assess alerts, simulate thresholds, flag incidents and compare channels |
+| [Python](python/) | Validated transactions, classified exceptions, measured fraud detection and identified unusual days using statistical control limits. |
+| [MySQL](sql/mysql/) | Checked staged records before loading the final table, logged each run and reconciled reporting measures with Python. |
+| [Tableau](tableau/Payments.twbx) | Turned a verified MySQL snapshot into four interactive dashboards with shared filters and transaction-level detail. |
 
-## Which files to use
+## Tableau Dashboards
 
-| Current file | Purpose |
+| Dashboard | What stakeholders can explore |
 |---|---|
-| [Source](raw/Payments_Transaction_Monitoring.csv) | Immutable input |
-| [Accepted payments](processed/accepted_payments.csv) | 49,180 payments for MI and SQL staging |
-| [Rejected payments](rejected/rejected_payments.csv) | 560 hard failures |
-| [Review payments](review/review_payments.csv) | 260 payments awaiting a business decision |
-| [Run manifest](audit/phase1_run.json) | Published CSV checksums, input checksum, counts and repeatability result |
-| [Quality summary](audit/quality_summary.csv) | Outcome totals alongside field profiles, reason counts and exclusion splits in audit/ |
-| [Overall MI](reports/mi_summary/mi_overall_summary.csv) | Overall KPIs alongside the segment, calendar and reason reports |
-| [Monitoring](reports/statistical_analysis/monitoring_effectiveness.csv) | Confidence intervals alongside threshold, incident and channel tests |
+| Executive Payments | Monthly changes in volume, value, success, fees, service levels and alert precision |
+| Payment Operations | Failure and decline reasons, processing times and service-level compliance by channel |
+| Fraud Monitoring | Confirmed fraud, missed cases, financial impact and simulated alert thresholds |
+| Daily Performance | Daily payment trends, incident flags and data quality |
 
-**Legacy files** — exclude `processed/final_accepted_payments.csv`, all `*_df.csv` files and `processed/audit_file.json` from reporting. They predate the corrected split. The staged CSV contains all rows and is for validation only.
+---
 
-See the [data dictionary](documentation/data_dictionary.md), [validation rules and staging handoff](documentation/validation_rules.md), [metric definitions](documentation/metric_definitions.md) and [findings](documentation/findings.md). Phase 1 ends at the accepted CSV. No database connection or BI refresh is required for the Python run.
+## Key Business Findings
 
+**Processing speed varied by channel.** Only 34.46% of Direct Debit payments and 58.09% of Bank Transfers met the two-second target, compared with at least 93.48% for the other channels. Operations should check whether the same timing rules and service commitments apply across channels.
+
+**17 February stood out.** The failure rate reached 20.93%, above the 8.97% control limit. The [incident](reports/statistical_analysis/incident_analysis.csv) affected 113 failed payments worth £37,801.96. Processor and retry logs would help establish the cause.
+
+**Fewer alerts came at a cost in the simulation.** The current monitoring rule caught 221 of 319 confirmed fraud cases. [Raising the risk threshold](reports/statistical_analysis/threshold_sweep.csv) from 60 to 65 would have reduced alerts from 664 to 361 but missed 28 additional fraud cases. Any change should weigh analyst capacity against the cost of missed fraud.

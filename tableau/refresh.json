@@ -1,0 +1,13 @@
+{
+  "run_id": "cf89a287-b6cb-4168-9c5f-f311598f83ea",
+  "python_run_id": "2b000f51-6bb8-4dbc-a4fc-77e8b52a0a95",
+  "ended_at": "2026-12-28 20:13:26.031640",
+  "input_count": "50000",
+  "accepted_count": "49180",
+  "rejected_count": "560",
+  "review_count": "260",
+  "status": "passed",
+  "exported": "2026-12-28T20:54:22.540252+00:00",
+  "daily_checks": 90,
+  "segment_checks": 180
+}
